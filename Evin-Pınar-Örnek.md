@@ -1,4 +1,4 @@
-![](http://i.hizliresim.com/0mYoN9.png)
+![](http://i.hizliresim.com/A59d70.png)
 * I am a junior CmpE student in Bogazici University. 
 
 * I have graduated from Ankara Ataturk Anadolu Highschool(I'm from Ankara.)
