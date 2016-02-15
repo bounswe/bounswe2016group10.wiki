@@ -1,6 +1,0 @@
-Our group members are:
-* [[Osman Nuri Kar|Osman Nuri Kar]]
-* [[İsmet Koralay|İsmet Koralay]]
-* [[Batuhan Demir|Batuhan Demir]]
-* [[Tuna Han Salih Meral|Tuna Han Salih Meral]]
-* [[Evin Pınar Örnek|Evin Pınar Örnek]]
