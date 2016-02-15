@@ -1,7 +1,9 @@
 Welcome to the bounswe2016group10 wiki!
 
+# Group members
+***
 
-**## Group Members:**
+
 * [[Osman Nuri Kar|Osman Nuri Kar]]
 * [[İsmet Koralay|İsmet Koralay]]
 * [[Batuhan Demir|Batuhan Demir]]
