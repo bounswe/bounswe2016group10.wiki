@@ -1,23 +1,17 @@
-[[HOME|Home]]
----
+## [[HOME|Home]]
 
-Meeting Notes
----
+## Meeting Notes
+
 [[Meeting-1|#1 Meeting   15.02.16]]
 
-Group Members
----
-[[Batuhan Demir|Batuhan Demir]]
+## Group Members
 
-[[Evin Pınar Örnek|Evin Pınar Örnek]]
-
-[[İsmet Koralay|İsmet Koralay]]
-
-[[Korhan Çağın Geboloğlu|Korhan Çağın Geboloğlu]]
-
-[[Osman Nuri Kar|Osman Nuri Kar]]
-
-[[Tuna Han Salih Meral|Tuna Han Salih MERAL]]
+[[Batuhan Demir|Batuhan Demir]]  
+[[Evin Pınar Örnek|Evin Pınar Örnek]]  
+[[İsmet Koralay|İsmet Koralay]]  
+[[Korhan Çağın Geboloğlu|Korhan Çağın Geboloğlu]]  
+[[Osman Nuri Kar|Osman Nuri Kar]]  
+[[Tuna Han Salih Meral|Tuna Han Salih MERAL]]  
 
 
 
