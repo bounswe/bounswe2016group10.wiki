@@ -12,9 +12,11 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 * How to plan all of these
 
 ### Communication in Software Engineering
+
 How to use some kind of *communication* *tools* like Wiki, Meetings, E-mails efficiently is a must in *Software Engineering*.
 
 ## Group members
+
 * [[Osman Nuri Kar|Osman Nuri Kar]]
 * [[İsmet Koralay|İsmet Koralay]]
 * [[Batuhan Demir|Batuhan Demir]]
@@ -23,4 +25,5 @@ How to use some kind of *communication* *tools* like Wiki, Meetings, E-mails eff
 * [[Korhan Çağın Geboloğlu|Korhan Çağın Geboloğlu]]
 
 ## Meetings
+
 * [[Meeting-1|#1 Meeting   15.02.16]]
