@@ -2,7 +2,7 @@ Meeting Notes
 ---
 [[Meeting-1|#1 Meeting   15.02.16]]
 
-Team Members
+Group Members
 ---
 [[Batuhan Demir|Batuhan Demir]]
 
