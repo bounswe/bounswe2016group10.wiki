@@ -1,1 +1,1 @@
-Deneme
+Deneme, I'll finish this in short time. [Don't worry](https://www.youtube.com/watch?v=d-diB65scQU) Guys :) 
