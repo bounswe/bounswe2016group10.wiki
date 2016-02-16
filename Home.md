@@ -1,6 +1,6 @@
 # CmpE 352 Group Project
 
-This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. I am a 3rd year undergraduate student in that department. 
+This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
 ## Features will be covered during this project in order to have a final **Software Product**
 
