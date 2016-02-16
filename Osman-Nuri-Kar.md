@@ -4,6 +4,7 @@ My name is Osman Nuri Kar. I am a 3rd year undergrad student studying Computer E
 * A *fisherman* on lakes and bosphorus
 ![fisherman](http://i.hizliresim.com/QZDEly.jpg)
 * Advanced 3 cushion *billiards player*
+
 ![billiards player](http://i.hizliresim.com/bJqAMm.jpg)
 * Amazing *tennis player*
 ![tennis player](http://i.hizliresim.com/Vvo5vB.jpg)
