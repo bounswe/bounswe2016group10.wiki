@@ -1,4 +1,18 @@
-Welcome to the bounswe2016group10 wiki!
+# CmpE 352 Group Project
+
+This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. I am a 3rd year undergraduate student in that department. 
+
+## Features will be covered during this project in order to have a final **Software Product**
+
+* Requirements of a project
+* Design of a project
+* Implementation (Coding part)
+* How to use *Tools* & *Metodologies* as a _Software Engineer_
+* Teamwork
+* How to plan all of these
+
+### Communication in Software Engineering
+How to use some kind of *communication* *tools* like Wiki, Meetings, E-mails efficiently is a must in *Software Engineering*.
 
 ## Group members
 ***
