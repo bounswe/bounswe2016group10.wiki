@@ -7,3 +7,6 @@ Welcome to the bounswe2016group10 wiki!
 * [[Batuhan Demir|Batuhan Demir]]
 * [[Tuna Han Salih Meral|Tuna Han Salih Meral]]
 * [[Evin Pınar Örnek|Evin Pınar Örnek]]
+
+## Meetings
+***
