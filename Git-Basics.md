@@ -22,11 +22,11 @@ If you are on a RedHat-based distribution like Fedora:
 
 ###Installing on Mac
 
-You can download the binary installer file from <http://git-scm.com/download/mac>
+You can download the binary installer file from [here](http://git-scm.com/download/mac)
 
 ###Installing on Windows
 
-You can download the binary installer file from <http://git-scm.com/download/win>
+You can download the binary installer file from [here](http://git-scm.com/download/win)
 
 ##Configuring Git
 
