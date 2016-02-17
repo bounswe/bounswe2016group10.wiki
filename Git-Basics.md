@@ -184,3 +184,9 @@ When you do a commit but forget to add some changes, there is no need to make an
 If you make a file staged but want to make it unstaged, you can use `git reset HEAD <file>` command.
 
 If you modify a file but want to unmodify it, you can use `git checkout -- <file>`.
+
+##References
+
+* <https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control>
+* <https://www.atlassian.com/git/tutorials/setting-up-a-repository/>
+* <http://www.vogella.com/tutorials/Git/article.html>
