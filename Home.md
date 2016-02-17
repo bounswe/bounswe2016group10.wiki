@@ -38,6 +38,7 @@ How to use some kind of *communication* *tools* like Wiki, Meetings, E-mails eff
 * [[Tuna Han Salih Meral|Tuna Han Salih Meral]]
 * [[Evin Pınar Örnek|Evin Pınar Örnek]]
 * [[Korhan Çağın Geboloğlu|Korhan Çağın Geboloğlu]]
+* [[Furkan Kavukçu|Furkan Kavukçu]]
 
 ## Meetings
 
