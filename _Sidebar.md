@@ -13,5 +13,7 @@
 * [[Osman Nuri Kar|Osman Nuri Kar]]  
 * [[Tuna Han Salih Meral|Tuna Han Salih MERAL]]  
 
+## References
 
+* [[Git| GIt Basics]]
 
