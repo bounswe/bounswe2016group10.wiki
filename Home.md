@@ -47,3 +47,4 @@ How to use some kind of *communication* *tools* like Wiki, Meetings, E-mails eff
 ## References
 
 * [[Git| Git Basics]]
+* [[Issue System| Issue System]]
