@@ -27,3 +27,7 @@ How to use some kind of *communication* *tools* like Wiki, Meetings, E-mails eff
 ## Meetings
 
 * [[Meeting-1|#1 Meeting   15.02.16]]
+
+## References
+
+* [[Git| Git Basics]]
