@@ -2,12 +2,16 @@ My name is Osman Nuri Kar. I am a 3rd year undergrad student studying Computer E
 
 ### Hobbies
 * A *fisherman* on lakes and bosphorus
+
 ![fisherman](http://i.hizliresim.com/5MPn9z.png)
 * Advanced 3 cushion *billiards player*
+
 ![billiards player](http://i.hizliresim.com/D4z5oo.jpg)
 * Amazing *tennis player*
+
 ![tennis player](http://i.hizliresim.com/lvJNBr.png)
 * Beşiktaş forever
+
 ![Beşiktaş](http://i.hizliresim.com/MLNB91.png)
 * Professional *bridge player*
 
