@@ -24,7 +24,7 @@ One word summary of Wiki: *Collaborative content sharing*
  * After *work distribution* every distributed work is called *action item*
  * These action items mostly involve some *decisions*
 
-# `If a feature is needed, do the best! `
+## `If a feature is needed, do the best! `
 
 Where are you?
 
