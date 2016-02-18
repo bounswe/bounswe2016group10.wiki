@@ -32,4 +32,4 @@ At home (not an engineer)
 
 Where are you?
 
-![Kurköy](http://i.hizliresim.com/vn0JLr.png) Kurtköy/İstanbul, 40.913399, 29.298076 (an engineer doing his/her best)
+![Kurköy](http://i.hizliresim.com/vn0JLr.png) Kurtköy/İstanbul, 40.913399, 29.298076 (an engineer doing his best)
