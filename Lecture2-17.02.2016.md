@@ -51,3 +51,5 @@ There are two types of requirements
 
 Properties that a perfect requirement should have: 
 *Correctness, Unambiguity, Completeness, Consistency, Verifiability(What a word), Modifiability, Trackability*
+
+Final word: You have just been a *stakeholder* for this document as a reader
