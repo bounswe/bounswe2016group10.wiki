@@ -39,3 +39,7 @@ My name is Osman Nuri Kar. I am a 3rd year undergrad student studying Computer E
 
 * [CmpE 352 Software Project](https://github.com/bounswe/bounswe2016group10/wiki)
 * Android Application Project [Bilgi Havuzu](https://play.google.com/store/apps/details?id=onkar.datapool)
+
+## Contact me
+* [GitHub](https://github.com/osmannnurikar)
+* E-mail: reklamkanali@gmail.com
