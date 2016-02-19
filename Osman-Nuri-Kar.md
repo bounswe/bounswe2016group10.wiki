@@ -1,6 +1,6 @@
 My name is Osman Nuri Kar. I am a 3rd year undergrad student studying Computer Enginnering at Boğaziçi University. Interested in Search Engines, Database Management Systmes and Data itself. Currently I am in a software project in Computer Engineering department at Boğaziçi University.
 
-### Hobbies
+### Hobbies [Skip Hobbies](https://github.com/bounswe/bounswe2016group10/wiki/Osman-Nuri-Kar#programming-skills)
 * A *fisherman* on lakes and bosphorus
 
 ![fisherman](http://i.hizliresim.com/5MPn9z.png)
