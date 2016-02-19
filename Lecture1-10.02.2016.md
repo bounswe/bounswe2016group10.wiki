@@ -33,3 +33,5 @@ At home (not an engineer)
 Where are you?
 
 ![Kurköy](http://i.hizliresim.com/vn0JLr.png) Kurtköy/İstanbul, 40.913399, 29.298076 (an engineer doing his best)
+
+[Continue with next lecture>>](https://github.com/bounswe/bounswe2016group10/wiki/Lecture2-17.02.2016)
