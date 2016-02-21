@@ -49,6 +49,7 @@ Requirements are mostly use of Design, Communicate and Test. Always state the se
 There are two types of requirements;
 * Functional Requirements (Sign Up, Search, Upload, Like etc...)
 * Non-functional Requirements (System response time, Database model, Encryption technology used etc...)
+
 also requirements consists of;
 * User Requirements : Written for customers, Natural Language.
 * System Requirements : Detailed descriptions system functions, services, and operational constraints.
