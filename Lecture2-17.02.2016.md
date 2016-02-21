@@ -36,11 +36,22 @@ It is actually to compare your plan with the actual state of it. Shortly Planned
 * Effort Tracking
 * Schedule Tracking
 
+## Software Project Lifecycles
+Project Lifecycle describes the project in
+terms of its phases. Some of lifecyles are;
+* Waterfall
+* Spiral
+* Iterative
+* Agile
+
 ## Requirements
 Requirements are mostly use of Design, Communicate and Test. Always state the services needed and constraints(restrictions) of the requirement.
-There are two types of requirements
+There are two types of requirements;
 * Functional Requirements (Sign Up, Search, Upload, Like etc...)
 * Non-functional Requirements (System response time, Database model, Encryption technology used etc...)
+also requirements consists of;
+* User Requirements : Written for customers, Natural Language.
+* System Requirements : Detailed descriptions system functions, services, and operational constraints.
 
 ### Requirements Language
 * To be consistent use a standart language.
