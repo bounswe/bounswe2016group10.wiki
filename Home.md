@@ -2,7 +2,7 @@
 
 This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
-## Objectives
+###[[Objectives of our team|Objectives of our team]]
 
 ## Group members
 
