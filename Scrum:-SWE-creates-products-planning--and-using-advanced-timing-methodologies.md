@@ -1,4 +1,4 @@
-[Team](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#software-team-componenets), [Release Planning](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#release-planning), [Estimation](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#estimation-techniques), [Sprints](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#sprints), [Burndown Charts](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#burndown-charts), [Daily Scrums](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#daily-scrums), [Scrum Management Tools](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#scrum-management-tool)
+[Team](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#software-team-components), [Release Planning](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#release-planning), [Estimation](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#estimation-techniques), [Sprints](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#sprints), [Burndown Charts](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#burndown-charts), [Daily Scrums](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#daily-scrums), [Scrum Management Tools](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#scrum-management-tool)
 
 ## Software Team Componenets
 In a software product team:
@@ -31,10 +31,10 @@ Sprints are short duration *milestones* that allow teams to tackle a managable c
 ## Daily Scrums
 A short stand-up meetings to notify all team members about what is done, what should be done, what the problems are and how to solve them.
 
-## Scrum Management Tool
-[The tool can be found here](https://www.axosoft.com/)
+**Final word:** Divide the project into atomic tasks, estimate all of them a time and set priorities of importance. Regroup atomic tasks into Sprints which are basic testable functionalities and use the overall completed aims in terms of time estimated for them and time they lasted. Do all these in a planned and well timed manner.
 
-Final word: Divide the project into atomic tasks, estimate all of them a time and set priorities of importance. Regroup atomic tasks into Sprints which are basic testable functionalities and use the overall completed aims in terms of time estimated for them and time they lasted. Do all these in a planned and well timed manner.
+### Scrum Management Tool
+[The tool can be found here](https://www.axosoft.com/)
 
 ###Reference
 [https://www.youtube.com/watch?v=XU0llRltyFM](https://www.youtube.com/watch?v=XU0llRltyFM)
