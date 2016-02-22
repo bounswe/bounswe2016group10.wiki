@@ -32,7 +32,7 @@ Sprints are short duration *milestones* that allow teams to tackle a managable c
 A short stand-up meetings to notify all team members about what is done, what should be done, what the problems are and how to solve them.
 
 ## Scrum Management Tool
-[OnTime](https://www.axosoft.com/)
+[The tool can be found here](https://www.axosoft.com/)
 
 Final word: Divide the project into atomic tasks, estimate all of them a time and set priorities of importance. Regroup atomic tasks into Sprints which are basic testable functionalities and use the overall completed aims in terms of time estimated for them and time they lasted. Do all these in a planned and well timed manner.
 
