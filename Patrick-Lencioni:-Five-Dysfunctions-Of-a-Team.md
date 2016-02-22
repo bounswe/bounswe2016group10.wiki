@@ -19,3 +19,6 @@ Spiritual guidance and thought of being vulnerable
 Even if one member of a team has trust problem it hurts the whole team
 
 Final word: Do not fake it, be real and honest. Be able to say "I screwed up!"
+
+###Reference
+[https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10](https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10)
