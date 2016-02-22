@@ -33,8 +33,6 @@ A short stand-up meetings to notify all team members about what is done, what sh
 
 **Final word:** Divide the project into atomic tasks, estimate all of them a time and set priorities of importance. Regroup atomic tasks into Sprints which are basic testable functionalities and use the overall completed aims in terms of time estimated for them and time they lasted. Do all these in a planned and well timed manner.
 
-### Scrum Management Tool
-[The tool can be found here](https://www.axosoft.com/)
-
 ###Reference
+[The Scrum Management Tool](https://www.axosoft.com/)
 [https://www.youtube.com/watch?v=XU0llRltyFM](https://www.youtube.com/watch?v=XU0llRltyFM)
