@@ -48,3 +48,5 @@ How to use some kind of *communication* *tools* like Wiki, Meetings, E-mails eff
 
 * [[Git| Git Basics]]
 * [[Issue System| Issue System]]
+* [Scrum](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies)
+* [Patrick Lencioni](https://github.com/bounswe/bounswe2016group10/wiki/Patrick-Lencioni:-Five-Dysfunctions-Of-a-Team)
