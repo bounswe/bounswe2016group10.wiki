@@ -26,7 +26,7 @@ Seems that they just made a mistake checking whether 2000 is a leap year or not.
 * U.S spent millions of dollars to combat with this problem.
 * It is about in total 300 billion dollars for the damage and upgrades to solve the problem.
 
-## What was the solutions?
+## What was the solution?
 The simplest solution was the best: "Dates are expanded in 4 digits"
 
 Final words: Such a problem will occur again in 2038 in 32-bit UNIX systems. Most popular job was about "every kind of Y2K problems can be solved".
