@@ -1,6 +1,6 @@
 One of the most popular software problems of all time: Y2K (Year 2000)
 
-It is a problem based on date formatting in computer systems which occured while the date changes from 31 December 1999 to 1 January 2000. In fact the problem had begun before 2000 as people realized that they will encounter such a problem and they tried to find solutions in *fear*.
+It is a problem based on date formatting in computer systems which occurred while the date changes from 31 December 1999 to 1 January 2000. In fact the problem had begun before 2000 as people realized that they will encounter such a problem and they tried to find solutions in *fear*.
 
 Sources of the problem:
 * **Two digit year format**: Mostly between 1940s and 1960s cost of memory storage was very expensive so that system developers prefered to use a prefix "19" for all years until 2000. In this way, they succeeded to store any date in form of 19XY just storing the last two digits ( XY ) of it saving the memory space for two digits prefix ( 19 ).
