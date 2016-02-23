@@ -24,3 +24,4 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 * [[Issue System| Issue System]]
 * [Scrum](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies)
 * [Patrick Lencioni](https://github.com/bounswe/bounswe2016group10/wiki/Patrick-Lencioni:-Five-Dysfunctions-Of-a-Team)
+* [[Teamwork, Good&Bad Practices and Lifecycles | Teamwork, Good&Bad Practices and Lifecycles]]
