@@ -1,6 +1,6 @@
 [Team](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#software-team-components), [Release Planning](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#release-planning), [Estimation](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#estimation-techniques), [Sprints](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#sprints), [Burndown Charts](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#burndown-charts), [Daily Scrums](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#daily-scrums), [Scrum Management Tools](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies#scrum-management-tool)
 
-## Software Team Componenets
+## Software Team Components
 In a software product team:
 * Product owner
 * Scrum master (Team leader, project manager)
