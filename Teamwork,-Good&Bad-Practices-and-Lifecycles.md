@@ -6,7 +6,6 @@ Since every software depelopment team consists of people, they need to communica
 - *Responbilities* : Good communication makes every team members work clear.
 - *Training* : Good team communication keeps the team updated with new information so that noone stay behind.
      
-_Reference:_ [How Communication Affects Teamwork](http://smallbusiness.chron.com/communication-affects-teamwork-11199.html)
 ### The Best Software Engineering Practices
 In general practises can be seen as 2 main partion; **_individual practises_** and **_team practises_**.
 Some effective practises are:
@@ -21,9 +20,6 @@ Some effective practises are:
 
 - **Continuous Integration** ; developer _must_ integrate code early and often to avoid dramatic problems trying to integrate code later.
 
-_Reference:_ [What Are The Best Software Engineering Practices?](https://www.excella.com/insights/best-software-engineering-practices)
-
-
 ### Good&Bad Practises in Software Engineering
 Good Practises | Bad Practises
 -------------- | -------------
@@ -33,8 +29,6 @@ Use component architecture | Insufficient testing
 Model software visually | Insufficient requirements management  
 Verify quality | Undetected inconsistencies in requirements, designs and implementations
 Control change | Brittle architecture 
-
-_Reference:_ [Best Practises in Developing Program](https://www.cs.utexas.edu/~mitra/csSummer2014/cs312/lectures/bestPractices.html)
 
 ### Software Development Lifecycle
 Software is created and maintained through a structured process called the *software development life cycle*. Projects are done by composing it into phases and each phase produce a certain deliverable. There are some most used lifecycles in software engineering;
@@ -57,7 +51,10 @@ Also there are 2 crucial acts of Agile teams that is _continuous mentoring_ that
 
 Agile team not only consists of developers but product managers, designers, marketers etc. Mainly agile teams takes place around 3 phases; Make, Operate and Sell. The most popular framework of agile is so called "Scrum".
 
-_References:_ [The Software Engineering Life Cycle](http://www.softwareengineerinsider.com/articles/se-life-cycle.html#.Vsy3ASh95hF) and
-[How to build a kick-ass agile team](https://www.atlassian.com/agile/teams)
 
-
+# References
+* [How Communication Affects Teamwork](http://smallbusiness.chron.com/communication-affects-teamwork-11199.html)
+*  [What Are The Best Software Engineering Practices?](https://www.excella.com/insights/best-software-engineering-practices)
+* [Best Practises in Developing Program](https://www.cs.utexas.edu/~mitra/csSummer2014/cs312/lectures/bestPractices.html)
+* [The Software Engineering Life Cycle](http://www.softwareengineerinsider.com/articles/se-life-cycle.html#.Vsy3ASh95hF)
+* [How to build a kick-ass agile team](https://www.atlassian.com/agile/teams)
