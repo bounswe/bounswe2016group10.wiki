@@ -1,10 +1,10 @@
 
 ### Communication Effects on Teamwork
 Since every software depelopment team consists of people, they need to communicate to each other to produce something. And communication first and the most crucial element of a team. As good communication among team increase productivity and success, on the other hand poor communication may even make you halt the project.
-- *Increases interaction* : Good team communication makes team better understanding each other strengths or weakness.
-- *Conflict* : If there is not a good communication in a team, this is inevitable.
-- *Responbilities* : Good communication makes every team members work clear.
-- *Training* : Good team communication keeps the team updated with new information so that noone stay behind.
+- **Increases interaction** : Good team communication makes team better understanding each other strengths or weakness.
+- **Conflict** : If there is not a good communication in a team, this is inevitable.
+- **Responbilities** : Good communication makes every team members work clear.
+- **Training** : Good team communication keeps the team updated with new information so that noone stay behind.
      
 ### The Best Software Engineering Practices
 In general practises can be seen as 2 main partion; **_individual practises_** and **_team practises_**.
