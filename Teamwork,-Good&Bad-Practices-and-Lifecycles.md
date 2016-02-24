@@ -5,7 +5,9 @@ Since every software depelopment team consists of people, they need to communica
 - **Conflict** : If there is not a good communication in a team, this is inevitable.
 - **Responbilities** : Good communication makes every team members work clear.
 - **Training** : Good team communication keeps the team updated with new information so that noone stay behind.
-     
+
+Before going forward, [Here](http://i.hizliresim.com/Zk1Djo.jpg) is funny photograph about how team members are thinking about other members 
+      
 ### The Best Software Engineering Practices
 In general practises can be seen as 2 main partion; **_individual practises_** and **_team practises_**.
 Some effective practises are:
