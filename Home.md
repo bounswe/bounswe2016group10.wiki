@@ -2,7 +2,7 @@
 
 This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
-###[[What we will do this semester?|What we will do this semester?]]
+###[[What will we do this semester?|What will we do this semester?]]
 
 ### [[Project Definition|Project Definition]]
 ### [[Themes and Features|Themes and Features]]
