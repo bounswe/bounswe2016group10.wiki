@@ -4,6 +4,13 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 
 ###[[What we will do this semester?|What we will do this semester?]]
 
+# [[Project Definition|Project Definition]]
+# [[Themes and Features|Themes and Features]]
+# [[Personas|Personas]]
+# [[User Stories|User Stories]]
+# [[Domain Analysis|Domain Analysis]]
+
+
 ## Group members
 
 * [[Osman Nuri Kar|Osman Nuri Kar]]
