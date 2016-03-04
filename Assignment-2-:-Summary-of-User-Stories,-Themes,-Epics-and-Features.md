@@ -25,12 +25,11 @@ User Story 2: Role:"USER" - Action:"FILTER SEARCH RESULTS" - Purpose:"I CAN FIND
 User Story 3: Role:"USER" - Action:"FILTER SEARCH RESULTS ACCORDING TO LIKE NUMBERS" - Purpose:"FIND MOST LIKED ONES" (A more atomic user story example)
 
 
-
 ## THEMES and _Features_
-* LOG IN
-* SIGN UP
-* PUBLISH
-* ORDER
+* LOG IN : _Administrator Login_, _User Login_, _Guest Login_
+* SIGN UP : 
+* PUBLISH : 
+* ORDER : _Seeing the Situation of Order_, _Cancelling Order_, _Updating Order_, _Seeing All Orders_
 * SEARCH
 * VOTE
 * BUY
