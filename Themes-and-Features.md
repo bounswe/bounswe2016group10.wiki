@@ -15,24 +15,24 @@ It is a crowdsourcing application for web and android(mobile) clients.
 * **PROFILES**
     * (US-1)As a PersonaP I want to have a profile so that people can know about who I am
         * *Editing Profile*
-            * (US-1.1)As a PersonaEP I want to edit my profile so that I can update my personal informations
+            * **(US-1.1)**As a PersonaEP I want to edit my profile so that I can update my personal informations
                 * Editing Profile Image
                 * `If I am a registered user I can edit my profile.`
                 * `I can upload such format of images regardless of their sizes (.jpeg, .jpg, .png, .gif)`
                 * Editing Contacts and Personal Information
                 * `I can select my location from a geographical map for my location information`
         * *Deleting Profile*
-            * (US-1.2)As a PersonaDP I want to delete my profile aiming that not to use application/client anymore
+            * **(US-1.2)**As a PersonaDP I want to delete my profile aiming that not to use application/client anymore
         * *Sharing My Profile*
-            * (US-1.3)As a PersonaSMP I want to share my profile in social media so that people know about who I am as a ProjectNameUser
+            * **(US-1.3)**As a PersonaSMP I want to share my profile in social media so that people know about who I am as a ProjectNameUser
         * *Creating Profile*
-            * (US-1.4)As a PersonaCP I want to create a profile so that I have a summary about me for other users
+            * **(US-1.4)**As a PersonaCP I want to create a profile so that I have a summary about me for other users
             * `If I am an unregistered user olden than 12 years old, I can create a profile`
     * (US-2)As a PersonaQ I want to see other users' profiles so that I can know different kind of people
         * *Seing Others' Contributions*
-            * (US-2.1)As a PersonaSOC I want to see any contribution of a user so that I can learn what are his/her interests
+            * **(US-2.1)**As a PersonaSOC I want to see any contribution of a user so that I can learn what are his/her interests
         * *Following Request*
-            * (US-2.2)As a PersonaFR I want to send a following request to a user so I can see his full profile and contributions in case of they are not public.
+            * **(US-2.2)**As a PersonaFR I want to send a following request to a user so I can see his full profile and contributions in case of they are not public.
             * `If I am a registered user aiming to follow someone, I can send a following request to any user`
         * *Sending Message*
             * (Us-2.3)As a PersonaSM I want to send a message to any user so that I can concact with them
