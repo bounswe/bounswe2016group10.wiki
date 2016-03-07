@@ -21,7 +21,6 @@ It is a crowdsourcing application for web and android(mobile) clients.
                 * `I can upload such format of images regardless of their sizes (.jpeg, .jpg, .png, .gif)`
                 * Editing Contacts and Personal Information
                 * `I can select my location from a geographical map for my location information`
-                
         * *Deleting Profile*
             * (US-1.2)As a PersonaDP I want to delete my profile aiming that not to use application/client anymore
         * *Sharing My Profile*
@@ -36,7 +35,14 @@ It is a crowdsourcing application for web and android(mobile) clients.
             * (US-2.2)As a PersonaFR I want to send a following request to a user so I can see his full profile and contributions in case of they are not public.
             * `If I am a registered user aiming to follow someone, I can send a following request to any user`
         * *Sending Message*
-    * (US-3)As a PersonaR I want to search my friends' profiles so that I can contact them
+            * (Us-2.3)As a PersonaSM I want to send a message to any user so that I can concact with them
+            * `Registered/Unregistered user messages with permissions here`
+    * (US-3)As a PersonaR I want to search users' profiles so that I can contact them, follow them, and see their contributions
+            * *Search by Usernames/Names*
+                * (US-3.1)As a PersonaSBU I want to search users with their usernames so that I can find users which I know their usernames/names
+            * *Search by Locations*
+                * (US-3.2)As a PersonaSBL I want to search users with their location so that I can find any users in a specific location mostly around me, my school/office/home
+                * `If I am a registered user who has his location updated in his profile, I can search all contributions around me and see their summary on a geographical map`
     * (US-4)As a PersonaS I want to share my profile in social medias so that they know about what I am doing
 * ADD CONTRIBUTION (CONTENT)
     * (US-5)As a PersonaC I want to post a contribution so that people know about it
