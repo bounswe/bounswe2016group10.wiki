@@ -11,24 +11,50 @@ It is a crowdsourcing application for web and android(mobile) clients.
 * Localization for alternative languages.
 
 
-## THEME / *Feature* / User Stories
+## THEME / *Feature* / User Stories / `Acceptance Criteria`
 * PROFILES
- * (US-1)As a PersonaP I want to have a profile so that people can know about who I am
- * (US-2)As a PersonaQ I want to see other users' profiles so that I can know different kind of people
- * (US-3)As a PersonaR I want to search my friends' profiles so that I can contact them
- * (US-4)As a PersonaS I want to share my profile in social medias so that they know about what I am doing
+    * (US-1)As a PersonaP I want to have a profile so that people can know about who I am
+        * *Editing Profile*
+            * (US-1.1)As a PersonaEP I want to edit my profile so that I can update my personal informations
+                * Editing Profile Image
+                * `If I am a registered user I can edit my profile.`
+                * `I can upload such format of images regardless of their sizes (.jpeg, .jpg, .png, .gif)`
+                * Editing Contacts and Personal Information
+                * `I can select my location from a geographical map for my location information`
+                
+        * *Deleting Profile*
+            * (US-1.2)As a PersonaDP I want to delete my profile aiming that not to use application/client anymore
+        * *Sharing My Profile*
+            * (US-1.3)As a PersonaSMP I want to share my profile in social media so that people know about who I am as a ProjectNameUser
+        * *Creating Profile*
+            * (US-1.4)As a PersonaCP I want to create a profile so that I have a summary about me for other users
+            * `If I am an unregistered user olden than 12 years old, I can create a profile`
+    * (US-2)As a PersonaQ I want to see other users' profiles so that I can know different kind of people
+        * *Seing Others' Contributions*
+            * (US-2.1)As a PersonaSOC I want to see any contribution of a user so that I can learn what are his/her interests
+        * *Following Request*
+            * (US-2.2)As a PersonaFR I want to send a following request to a user so I can see his full profile and contributions in case of they are not public.
+            * `If I am a registered user aiming to follow someone, I can send a following request to any user`
+        * *Sending Message*
+    * (US-3)As a PersonaR I want to search my friends' profiles so that I can contact them
+    * (US-4)As a PersonaS I want to share my profile in social medias so that they know about what I am doing
 * ADD CONTRIBUTION (CONTENT)
- * (US-5)As a PersonaC I want to post a contribution so that people know about it
+    * (US-5)As a PersonaC I want to post a contribution so that people know about it
 * SEARCH
- * (US-6)As a PersonaS I want to search a content so that I can find what I look for
+    * (US-6)As a PersonaS I want to search a content so that I can find what I look for
 * LOCATION MAPPING
- * (US-7)As a PersonaL I want to see contributions on a geographical map so that I can have an idea what is going on where
+    * (US-7)As a PersonaL I want to see contributions on a geographical map so that I can have an idea what is going on where
 * QUESTIONS
- * (USX)As a PersonaQ I didnot like to ask a question, asking about what to whom?
+    * (USX)As a PersonaQ I didnot like to ask a question, asking about what to whom?
 * RATING CONTENT
- * (US-8)As a PersonaR I want to rate the contributions so that I can show my opinion about that contribution
+    * (US-8)As a PersonaR I want to rate the contributions so that I can show my opinion about that contribution
 * RECOMMENDATION
- * (US-9)As a PersonaR I need recommendations about the contents so that I can find interesting contents for myself
+    * (US-9)As a PersonaR I need recommendations about the contents so that I can find interesting contents for myself
 * LOCALIZATION
+    * (US-10)As a PersonaL I need to see the application/client in my native language so that I can understand it
+* FOLLOWING
+* SUBSCRIPTION
+* SIGN UP
+* LOG IN
 
 to be continued...
