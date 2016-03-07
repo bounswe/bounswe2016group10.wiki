@@ -12,7 +12,7 @@ It is a crowdsourcing application for web and android(mobile) clients.
 
 
 ## THEME / *Feature* / User Stories / `Acceptance Criteria`
-* PROFILES
+* **PROFILES**
     * (US-1)As a PersonaP I want to have a profile so that people can know about who I am
         * *Editing Profile*
             * (US-1.1)As a PersonaEP I want to edit my profile so that I can update my personal informations
@@ -44,23 +44,24 @@ It is a crowdsourcing application for web and android(mobile) clients.
                 * (US-3.2)As a PersonaSBL I want to search users with their location so that I can find any users in a specific location mostly around me, my school/office/home
                 * `If I am a registered user who has his location updated in his profile, I can search all contributions around me and see their summary on a geographical map`
     * (US-4)As a PersonaS I want to share my profile in social medias so that they know about what I am doing
-* ADD CONTRIBUTION (CONTENT)
+* **ADD CONTRIBUTION(CONTENT)**
     * (US-5)As a PersonaC I want to post a contribution so that people know about it
-* SEARCH
+* **SEARCH**
     * (US-6)As a PersonaS I want to search a content so that I can find what I look for
-* LOCATION MAPPING
+* **CONTENT LOCATION MAPPING**
     * (US-7)As a PersonaL I want to see contributions on a geographical map so that I can have an idea what is going on where
-* QUESTIONS
+* **QUESTIONS**
     * (USX)As a PersonaQ I didnot like to ask a question, asking about what to whom?
-* RATING CONTENT
+* **RATING CONTENT**
     * (US-8)As a PersonaR I want to rate the contributions so that I can show my opinion about that contribution
-* RECOMMENDATION
+* **RECOMMENDATION OF USER/CONTENT/TAG**
     * (US-9)As a PersonaR I need recommendations about the contents so that I can find interesting contents for myself
-* LOCALIZATION
+* **LOCALIZATION OF APPLICATION/CLIENT**
     * (US-10)As a PersonaL I need to see the application/client in my native language so that I can understand it
-* FOLLOWING
-* SUBSCRIPTION
-* SIGN UP
-* LOG IN
+* **FOLLOWING**
+* **SUBSCRIPTION FOR SYSTEM**
+* **SIGN UP**
+* **LOG IN**
+* **ADMINISTARATING**
 
 to be continued...
