@@ -28,7 +28,7 @@ It is a crowdsourcing application for web and android(mobile) clients.
         * *Creating Profile*
             * **(US-1.4)**As a PersonaCP I want to create a profile so that I have a summary about me for other users
             * `If I am an unregistered user olden than 12 years old, I can create a profile`
-    * (US-2)As a PersonaQ I want to see other users' profiles so that I can know different kind of people
+    * **(US-2)**As a PersonaQ I want to see other users' profiles so that I can know different kind of people
         * *Seing Others' Contributions*
             * **(US-2.1)**As a PersonaSOC I want to see any contribution of a user so that I can learn what are his/her interests
         * *Following Request*
