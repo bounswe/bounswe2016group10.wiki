@@ -23,6 +23,7 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 ## Meetings
 
 * [[Meeting-1|#1 Meeting   15.02.16]]
+* [[Meeting-2|#2 Meeting   07.03.16]]
 
 ## References
 
