@@ -19,6 +19,7 @@ Common Social Media Sites to Look For:
 + [Delicious](https://www.delicious.com)
 
 * ***TUMBLR***  
+https://pbs.twimg.com/profile_images/378800000674944067/46a92bd66d21179c0b856d0d33637f76_400x400.jpeg
 
     Tumblr is a social networking web page which consists of so many blogs. The purpose of Tumblr is that You can create a blog and share whatever you want. Tumblr is working in tandem with other social networking sites. Therefore, you can make quotations from other platforms. You can also follow others' blogs and see what they share. In addition, you can make comments on users' contents and react to them.  
     
@@ -29,6 +30,3 @@ Common Social Media Sites to Look For:
        _* People can make searches in our system in any case like tags, people, location etc._  
        _* In addition to ordinary contributions people can ask about anything they wonder._  
        _* People can reach any related post about a subject on our system or web easily._
-
-
-         ![](https://pbs.twimg.com/profile_images/378800000674944067/46a92bd66d21179c0b856d0d33637f76_400x400.jpeg)
