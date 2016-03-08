@@ -2,7 +2,7 @@ List of personas of the Project.
 
 NAME | PICTURE | DETAILS | GOAL
 --- | --- | ---- | ----
-Persona1 | ![](https://cdn2.iconfinder.com/data/icons/ios-7-style-metro-ui-icons/128/MetroUI_OS_Android.png)| Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas luctus varius diam, laoreet placerat ipsum cursus pulvinar. Praesent dignissim diam ac libero interdum, condimentum dignissim metus maximus. | Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed finibus ac felis at ullamcorper.
+Persona1 | ![](http://web.pdx.edu/~ngorman/nafiegorman/Draw%20Simpsons%20in%205%20steps1/img/lisa0.png)| Lisa is 8 years old and a second grade student in Springfield Elementary School. She is highly intelligent and top student in the school. She is a vegetarian and she plays saxophone.  | Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed finibus ac felis at ullamcorper.
 Persona2 | ![](https://cdn2.iconfinder.com/data/icons/ios-7-style-metro-ui-icons/128/MetroUI_OS_Android.png)| I am a Persona2 | Aıming bla bla
 Persona3 | ![](https://cdn2.iconfinder.com/data/icons/ios-7-style-metro-ui-icons/128/MetroUI_OS_Android.png)| I am a Persona3 | Aıming bla bla
 Persona4 | ![](https://cdn2.iconfinder.com/data/icons/ios-7-style-metro-ui-icons/128/MetroUI_OS_Android.png)| I am a Persona4 | Aıming bla bla
