@@ -29,3 +29,5 @@ Common Social Media Sites to Look For:
        _* People can make searches in our system in any case like tags, people, location etc._  
        _* In addition to ordinary contributions people can ask about anything they wonder._  
        _* People can reach any related post about a subject on our system or web easily._
+
+![](https://pbs.twimg.com/profile_images/378800000674944067/46a92bd66d21179c0b856d0d33637f76_400x400.jpeg)
