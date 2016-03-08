@@ -92,7 +92,11 @@ It is a crowdsourcing application for web and android(mobile) clients.
             * **(US-12.2)As a PersonaFU I want to follow users so that I can access their contributions easily
 * **SUBSCRIPTION FOR SYSTEM**
 * **SIGN UP**
-    * **(US-13)**As a PersonaSU I want to sign up to the system.
+    * **(US-13)**As a PersonaSU I want to sign up to the system so that I can follow easily what's happening at the site.
+        * ` Person want to sign up must be older than 12`
+        * ` Person have to give name, nickname, birth date and at least one contact info`
+        * ` Person must create a password which does not include nickname and part of birth date and, contains at least one uppercase letter and number` 
+        * ` Person have to read and accept the terms and conditions`
 * **LOGIN**
     * **(US-14)**As a registered PersonaLI I want to login to the system
 * **ADMINISTARATING**
