@@ -53,6 +53,15 @@ Although Quora and our project is similar in a way that they both has collaborat
         *Ours is rather conceptually more charming)
     * **Similarities**
 
+* ***Tsū***
+    * **General Description**
+Tsu is a social media network built,  most similar to Facebook . If you’ve ever used Facebook , then you’ll easily fit right in to working with Tsu, for the most part.The main key difference when comparing the two networks is the fact that they pay their users a majority of revenue earned ( up to 90%) when users view pages and therefore, the advertisements and it is an invite-only platform. 
+    * **Differences**
+        * First of all our users won't make any money from the content they publish.
+        * In order to join tsu, you must sign up on another member's "short code".There is no such restriction in our project any user can freely join and contribute.
+        
+
+
 * ***Twitter & Facebook***
 
 As we all know they are like definitions of social media. But these sites is like combination of feeds from users that have very sophisticated profile. In general individuals share their thoughts in different ways. We can say they are collaborative but they do not aim this. 
