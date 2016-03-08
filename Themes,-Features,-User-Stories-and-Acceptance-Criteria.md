@@ -23,20 +23,20 @@ It is a crowdsourcing application for web and android(mobile) clients.
                 * `I can select my location from a geographical map for my location information`
         * *Deleting Profile*
             * **(US-1.2)**As a user I want to delete my profile aiming that not to use application/client anymore
-            * **(US-1.3) **As a user I want to freeze my profile for some time so that i can come back later.
+            * **(US-1.3)**As a user I want to freeze my profile for some time so that i can come back later.
         * *Sharing My Profile*
-            * **(US-1.3)**As a user I want to share my profile in social media so that people know about who I am as a ProjectNameUser
+            * **(US-1.4)**As a user I want to share my profile in social media so that people know about who I am as a ProjectNameUser
         * *Creating Profile*
-            * **(US-1.4)**As a user I want to create a profile so that I have a summary about me for other users
+            * **(US-1.5)**As a user I want to create a profile so that I have a summary about me for other users
             * `If I am an unregistered user olden than 12 years old, I can create a profile`
             * `Every user has to have a unique username.`
             * `Usernames shouldn't include any spaces.
-            * **(US-1.5) **As a introvert user I want to keep my profile completely open only to the my followers so that others cant't see my profile.  
+            * **(US-1.6)**As a introvert user I want to keep my profile completely open only to the my followers so that others cant't see my profile.  
     * **(US-2)**As a user I want to see other users' profiles so that I can know different kind of people
         * *Seeing Others' Profile Page*
-            * **(US-2.1) **As a user I want to see any contributions of a user so that I can learn what are his/her interests.
-            * **(US-2.2) **As a user I want to see followers and followings of him/her so that i can have an idea about friends.
-            * **(US-2.3) **As a user I want to see mostly contributed topics of him/her so that i can learn interests.            
+            * **(US-2.1)**As a user I want to see any contributions of a user so that I can learn what are his/her interests.
+            * **(US-2.2)**As a user I want to see followers and followings of him/her so that i can have an idea about friends.
+            * **(US-2.3)**As a user I want to see mostly contributed topics of him/her so that i can learn interests.            
         * *Following Request*
             * **(US-2.4)**As a PersonaFR I want to send a following request to a user so I can see his full profile and contributions in case of they are not public.
             * `If I am a registered user aiming to follow someone, I can send a following request to any user`
@@ -50,7 +50,7 @@ It is a crowdsourcing application for web and android(mobile) clients.
             * **(US-3.2)**As a PersonaSBL I want to search users with their location so that I can find any users in a specific location mostly around me, my school/office/home
             * `If I am a registered user who has his location updated in his profile, I can search all contributions around me and see their summary on a geographical map`
        * *Search by Interests*
-            * **(US-3.1)**As a PersonaSBU I want to search users with their interests so that I can find users similar interests with mine.
+            * **(US-3.3)**As a PersonaSBU I want to search users with their interests so that I can find users similar interests with mine.
     * **(US-4)**As a PersonaS I want to share my profile in social medias so that they know about what I am doing
         * *Sharing Profile*
             * `User can do it easily by a share button.`
@@ -59,7 +59,7 @@ It is a crowdsourcing application for web and android(mobile) clients.
         * *Asking Questions*
             * **(US-5.1)**As a PersonaAQ I want to ask questions so that I can get answers from other users and get what I need
                 * *Editing Question*
-                    * **(US-5.1.1)As a PersonaEQ I want to edit my question so that I can correct the content if I made a mistake while asking
+                    * **(US-5.1.1)**As a PersonaEQ I want to edit my question so that I can correct the content if I made a mistake while asking
                         * `I can not edit a question after it has been answered by a user `
         * *Answering Questions*
             * **(US-5.2)**As a PersonaAQ I want to answer a question so that I can help all users who are interested in the answer of it.
