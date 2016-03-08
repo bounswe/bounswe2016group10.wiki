@@ -10,6 +10,7 @@
 ## Meeting Notes
 
 * [[Meeting-1|#1 Meeting   15.02.16]]
+* [[Meeting-2|#2 Meeting   07.03.16]]
 
 ## Group Members
 
