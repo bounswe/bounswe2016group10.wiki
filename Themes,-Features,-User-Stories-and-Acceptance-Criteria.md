@@ -100,5 +100,5 @@ It is a crowdsourcing application for web and android(mobile) clients.
     * **(US-14)**As a registered PersonaLI I want to login to the system
 * **ADMINISTARATING**
     * **(US-15)**As a PersonaAdmin I want to delete any contribution which does not satisfy the rules of contributions described in terms and conditions
-* **CONTRIBUTE STATISTICS**
+* **CONTRIBUTION STATISTICS**
     * **(US-16)** As a PersonaCS I want to know that how many people see my contribution so that I can figure out how many people are interested in my contributions.
