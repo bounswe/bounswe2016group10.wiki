@@ -17,12 +17,15 @@ Common Social Media Sites to Look For:
 + [Vox](https://www.vox.com)
 + [Delicious](https://www.delicious.com)
 
-
 * <img src="https://b.thumbs.redditmedia.com/yK_6r3YinYWZqCLBZCiwLylDjFyKmXXOmjQXXC6-vIA.jpg" height="30" width="30"> ***Reddit***
     * **General Description**
 It is an entertainment and a scoial news networking service which allows its users to contribute contents such as reference links to other contents or directly pure text content written by the user himself. It has a voting up/down system for contributions. It uses a categorization system to group the contents as areas of interest, and call this "subreddits". These subreddits are like games
     * **Differences**
+        * As our service supports mapping the contents, Reddit does not!
     * **Similarities**
+        * Contributing with both pure content from the user or direct links for other contents
+        * Areas of interest support
+        * Advanced search algorithms based on "subreddits" which are area of interests
     * **Why Our Product**
 
 Bla bla bla
