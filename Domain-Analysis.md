@@ -71,3 +71,19 @@ As we all know they are like definitions of social media. But these sites is lik
 - On the other hand our site is based on collaborative sharing of information all over the web by interests of users. 
 - In our site contents are more important than individuals and their profiles. 
 - Everyone can contribute and edit or warn or highlight contents. Semantics are real crucial in our project.
+
+
+* ***Linkedin***
+     * **General Description**
+Linkedin is a kind of social media, focus on corporate world. Users add contents about his/her work field instead of his personal life. Users can give information about experiences on the business world. Companies announce new job opportunities.
+       * An Example Linkedin Main Page: ![](http://i.hizliresim.com/v55Vo6.png)
+       * An Example Linkedin Profile Page: ![](http://i.hizliresim.com/a33pjz.png)
+     * **Similarities**
+         * Content base timeline
+         * Personal Profiles
+         * Following or Followed issue
+         * Creating content
+     * **Differences**
+         * Our project does not limit the contents. 
+         * Users do not have to give personal business life information.
+         * Joblist or seeking a job is not focus of our project.
