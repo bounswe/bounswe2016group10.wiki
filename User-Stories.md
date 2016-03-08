@@ -1,6 +1,0 @@
-User Stories: You are expected to write user stories that describe the functionalities of the software that you are going to develop, primarily from a user's perspective. User stories are basically short and simple descriptions of the features that are desired in the final outcome of the project. A rough user story format is as follows:
-As a <type of user>, I want <some goal> so that <some reason>.
-User stories are generally written in an informal manner, facilitating the ease of sharing ideas about the intended system, without the need for sticking to a strict format. 
-
-We recommend each group member to come up with a list of user stories first. Then, get together as a team and go over the user stories to come up with a complete list (> 30-40 stories). It is important that the user stories you come up with describe your system in a comprehensive manner, covering all the important features.
-For the user stories critical to your applications success (i.e. not login/register), come up with acceptance criteria.
