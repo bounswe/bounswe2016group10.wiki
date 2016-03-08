@@ -66,6 +66,9 @@ It is a crowdsourcing application for web and android(mobile) clients.
                 * *Editing Answer*
                     * **(US-5.2.1)**As a PersonaEA I want edit my answer anytime so that I can edit/remove/update my content in the answer in case of they have wrong, not up-to-date contents.
                         * `I can edit my anwers many times, involving to change the whole content of it`
+       * *Sharing Content*
+            * **(US-5.3)**As a PersonaSC I want to share my contents on other platforms so that more people can follow my contents.
+        
 * **SEARCH**
     * **(US-6)**As a PersonaS I want to search a content so that I can find what I look for
         * *Searching by Type of Content*
