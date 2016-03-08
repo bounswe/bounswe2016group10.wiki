@@ -76,16 +76,18 @@ It is a crowdsourcing application for web and android(mobile) clients.
     * **(US-6)** As a PersonaCLM I want to see most recommended topics for me which are somehow related to a geographical location on the map so that I can see the content distribution on the map to decide where to make some action.
 
 * **RATING CONTENT**
-    * **(US-7)** As a PersonaR I want to rate the contributions so that I can show my opinion about that contribution
-            * **(US-7.1)**As a PersonaR I want to rate contents both in good and bad ways so that I can evaluate it thoroughly.
+    * **(US-7)** As a PersonaR I want to rate the contributions so that I can show my opinion about that contribution.
+       * *Good and Bad Ratings*
+         * **(US-7.1)** As a PersonaR I want to rate contents both in good and bad ways so that I can evaluate it thoroughly.
     * **(US-8)** As a user I want to see number of views of posts so that I can see how popular is the post.
 
 * **RECOMMENDATION OF USER/CONTENT/TAG**
     * **(US-9)** As a PersonaR I want to see recommendations about the contents so that I can find interesting contents for myself.
-            * **(US-9.1)** As an user I want to see other contents related to tags so that I can find similar topics.
     * **(US-10)** As a PersonaA I want to see recommended users based on my follows so that I can find similar users.
+
 * **LOCALIZATION OF APPLICATION/CLIENT**
     * **(US-11)** As a PersonaL I need to see the application/client in my native language so that I can understand it.
+
 * **FOLLOWING**
     * **(US-12)** As a PersonaF I want to follow users and contents.
         * *Following Contents*
