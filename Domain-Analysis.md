@@ -20,10 +20,10 @@ Common Social Media Sites to Look For:
 
 * ***TUMBLR***  
 
-   # Tumblr is a social networking web page which consists of so many blogs. You can create a blog on Tumblr and share whatever you want. Tumblr is working in tandem with other social networking sites.Therefore, you can make quotations from other platforms. You can also follow others' blogs and see what they share. In addition, you can make comments on users' contents and react to them.  
+    Tumblr is a social networking web page which consists of so many blogs. You can create a blog on Tumblr and share whatever you want. Tumblr is working in tandem with other social networking sites.Therefore, you can make quotations from other platforms. You can also follow others' blogs and see what they share. In addition, you can make comments on users' contents and react to them.  
  
-   # In addition to Tumblr our system is offering some more features which are;  
+    In addition to Tumblr our system is offering some more features which are;  
 
-    ##   _* People can make searches in our system in any case like tags, people, location etc._  
-    ##   _* In addition to ordinary contributions people can ask about anything they wonder._  
-    ##   _* People can reach any related post about a subject on our system or web easily._
+       _* People can make searches in our system in any case like tags, people, location etc._  
+       _* In addition to ordinary contributions people can ask about anything they wonder._  
+       _* People can reach any related post about a subject on our system or web easily._
