@@ -52,22 +52,32 @@ It is a crowdsourcing application for web and android(mobile) clients.
        * *Search by Interests*
             * **(US-3.1)**As a PersonaSBU I want to search users with their interests so that I can find users similar interests with mine.
     * **(US-4)**As a PersonaS I want to share my profile in social medias so that they know about what I am doing
+        * *Sharing Profile*
             * `User can do it easily by a share button.`
 * **ADD CONTRIBUTION(CONTENT)**
     * **(US-5)**As a PersonaC I want to post a contribution so that people know about it
+        * *Asking Questions*
+            * **(US-5.1)**As a PersonaAQ I want to ask questions so that I can get answers from other users and get what I need
+        * *Answering Questions*
+            * **(US-5.5)**As a PersonaAQ I want to answer a question so that I can help all users who are interested in the answer of it.
+                * *Editing Answer*
+                    * **(US-5.5.1)**As a PersonaEA I want edit my answer anytime so that I can edit/remove/update my content in the answer in case of they have wrong, not up-to-date contents.
+                        * `I can edit my anwers many times, involving to change the whole content of it`
 * **SEARCH**
     * **(US-6)**As a PersonaS I want to search a content so that I can find what I look for
-        * **(US-6.1)** As a PersonaS I want to search for contents having type of "news" so that I will only deal with the news related to that topic 
+        * *Searching by Type of Content*
+            * **(US-6.1)** As a PersonaS I want to search for contents having type of "news" so that I will only deal with the news related to that topic.
 * **CONTENT LOCATION MAPPING**
     * **(US-7)**As a PersonaCLM I want to see most recommended topics for me which are somehow related to a geographical location on the map so that I can see the content distribution on the map to decide where to make some action.
 * **QUESTIONS**
-    * **(USX)**As a PersonaQ I didnot like to ask a question, asking about what to whom?
+    * **(US-8)**As a PersonaQ I want to ask questions so that other users can answer my question by supplying reference links, media, description etc...
+        * **(US-8.1)**As a PersonaQ I want to edit my questions so that I can notify other users about my satisfaction of the given answers.
 * **RATING CONTENT**
-    * **(US-8)**As a PersonaR I want to rate the contributions so that I can show my opinion about that contribution
+    * **(US-9)**As a PersonaR I want to rate the contributions so that I can show my opinion about that contribution
 * **RECOMMENDATION OF USER/CONTENT/TAG**
-    * **(US-9)**As a PersonaR I need recommendations about the contents so that I can find interesting contents for myself
+    * **(US-10)**As a PersonaR I need recommendations about the contents so that I can find interesting contents for myself
 * **LOCALIZATION OF APPLICATION/CLIENT**
-    * **(US-10)**As a PersonaL I need to see the application/client in my native language so that I can understand it
+    * **(US-11)**As a PersonaL I need to see the application/client in my native language so that I can understand it
 * **FOLLOWING**
 * **SUBSCRIPTION FOR SYSTEM**
 * **SIGN UP**
