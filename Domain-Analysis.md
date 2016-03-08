@@ -18,9 +18,8 @@ Common Social Media Sites to Look For:
 + [Delicious](https://www.delicious.com)
 
 
-* <img src="https://b.thumbs.redditmedia.com/yK_6r3YinYWZqCLBZCiwLylDjFyKmXXOmjQXXC6-vIA.jpg" height="30" width="30">***Reddit***
-* ***TUMBLR***  
-![](https://pbs.twimg.com/profile_images/485947845308993537/elFCA2UC_400x400.png)  
+* <img src="https://b.thumbs.redditmedia.com/yK_6r3YinYWZqCLBZCiwLylDjFyKmXXOmjQXXC6-vIA.jpg" height="30" width="30"> ***Reddit***
+* <img src="https://pbs.twimg.com/profile_images/485947845308993537/elFCA2UC_400x400.png" height="30" width="30"> ***TUMBLR***    
 
 Tumblr is a social networking web page which consists of so many blogs. The purpose of Tumblr is that You can create a blog and share whatever you want. Tumblr is working in tandem with other social networking sites. Therefore, you can make quotations from other platforms. You can also follow others' blogs and see what they share. In addition, you can make comments on users' contents and react to them.  
 
