@@ -4,6 +4,7 @@
 
 * [[Project Definition|Project Definition]]
 * [[Themes, Features, User Stories and Acceptance Criteria | Themes, Features, User Stories and Acceptance Criteria]]
+* [[Personas | Personas]]
 
 ## Meeting Notes
 
