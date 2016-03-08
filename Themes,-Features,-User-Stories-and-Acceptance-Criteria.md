@@ -106,6 +106,10 @@ It is a crowdsourcing application for web and android(mobile) clients.
         * `While logging in, I can see the final status of the login process with a response such as successful/wrong username-password/username-e-mail not found`
         * **(US-13.1)** As a registered PersonaLT I want to see the link for forgotten password in the login page so that I can reach my profile even if I cannot remember my password.
 * **ADMINISTARATING**
-    * **(US-14)**As a PersonaAdmin I want to delete any contribution which does not satisfy the rules of contributions described in terms and conditions
+    * **(US-14)**As a PersonaAdmin I want to see my jobs in different pages so that I can determine which part I will finish firstly.
+        * *Content Controlling*
+           * **(US-14.1)**As a PersonaAdmin I want to delete any contribution which does not satisfy the rules of contributions described in terms and conditions
+        * *Statistics*
+           * **(US-14.2)**As a PersonaSalesman I want to track how many click the website recieves on the Internet easily so that I can keep my slides updated all the time.
 * **CONTRIBUTION STATISTICS**
     * **(US-15)** As a PersonaCS I want to know that how many people see my contribution so that I can figure out how many people are interested in my contributions.
