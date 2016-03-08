@@ -32,9 +32,18 @@ _* In addition to ordinary contributions people can ask about anything they wond
 _* People can reach any related post about a subject on our system or web easily._
 
 * ***QUORA***
+
 Quora is a question-and-answer website in which users can ask, answer or edit questions. Quora evaluates answers and questions. It is simply a Q&A site and users do this collaboratively. 
 
 Although Quora and our project is similar in a way that they both has collaborative backbone and consist of users contributions, there will be some differences. 
 - First of all Quora is simple Q&A site whereas in our site users can have posts different than questions and does it in a more social media style.
 - In our site users contributions is mostly a combination of other social medias and like collaborative filtering of information/views of the wisdom of the crowds.
 - Ours is rather conceptually more charming)
+
+* ***Twitter & Facebook***
+
+As we all know they are like definitions of social media. But these sites is like combination of feeds from users that have very sophisticated profile. In general individuals share their thoughts in different ways. We can say they are collaborative but they do not aim this. 
+
+- On the other hand our site is based on collaborative sharing of information all over the web by interests of users. 
+- In our site contents are more important than individuals and their profiles. 
+- Everyone can contribute and edit or warn or highlight contents. Semantics are real crucial in our project.
