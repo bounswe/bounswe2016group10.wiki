@@ -58,10 +58,13 @@ It is a crowdsourcing application for web and android(mobile) clients.
     * **(US-5)**As a PersonaC I want to post a contribution so that people know about it
         * *Asking Questions*
             * **(US-5.1)**As a PersonaAQ I want to ask questions so that I can get answers from other users and get what I need
+                * *Editing Question*
+                    * **(US-5.1.1)As a PersonaEQ I want to edit my question so that I can correct the content if I made a mistake while asking
+                        * `I can not edit a question after it has been answered by a user `
         * *Answering Questions*
-            * **(US-5.5)**As a PersonaAQ I want to answer a question so that I can help all users who are interested in the answer of it.
+            * **(US-5.2)**As a PersonaAQ I want to answer a question so that I can help all users who are interested in the answer of it.
                 * *Editing Answer*
-                    * **(US-5.5.1)**As a PersonaEA I want edit my answer anytime so that I can edit/remove/update my content in the answer in case of they have wrong, not up-to-date contents.
+                    * **(US-5.2.1)**As a PersonaEA I want edit my answer anytime so that I can edit/remove/update my content in the answer in case of they have wrong, not up-to-date contents.
                         * `I can edit my anwers many times, involving to change the whole content of it`
 * **SEARCH**
     * **(US-6)**As a PersonaS I want to search a content so that I can find what I look for
