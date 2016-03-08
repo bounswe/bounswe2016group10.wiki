@@ -105,7 +105,7 @@ It is a crowdsourcing application for web and android(mobile) clients.
     * **(US-13)**As a registered PersonaLI I want to login to the system via different devices so that I can learn the news at the site immediately.
         * `While logging in, I can see the final status of the login process with a response such as successful/wrong username-password/username-e-mail not found`
         * **(US-13.1)** As a registered PersonaLT I want to see the link for forgotten password in the login page so that I can reach my profile even if I cannot remember my password.
-* **ADMINISTERING**
+* **ADMINISTRATING**
     * **(US-14)**As a PersonaAdmin I want to see my jobs in different pages so that I can determine which part I will finish firstly.
         * *Content Controlling*
            * **(US-14.1)**As a PersonaAdmin I want to delete any contribution which does not satisfy the rules of contributions described in terms and conditions
