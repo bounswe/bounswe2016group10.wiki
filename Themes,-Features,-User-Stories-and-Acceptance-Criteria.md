@@ -16,10 +16,10 @@ It is a crowdsourcing application for web and android(mobile) clients.
         * *Editing Profile*
             * **(US-1.1)** As a typical user I want to edit my profile so that I can update my personal information.
                 * Editing Profile Image
-                * `If I am a registered user I can edit my profile.`
-                * `I can upload such format of images regardless of their sizes (.jpeg, .jpg, .png, .gif)`
-                * Editing Contacts and Personal Information
-                * `I can select my location from a geographical map for my location information`
+                 * `If I am a registered user I can edit my profile.`
+                 * `I can upload such format of images regardless of their sizes (.jpeg, .jpg, .png, .gif)`
+                 * Editing Contacts and Personal Information
+                 * `I can select my location from a geographical map for my location information`
         * *Deleting Profile*
             * **(US-1.2)**As a user I want to delete my profile aiming that not to use application/client anymore
             * **(US-1.3)**As a user I want to freeze my profile for some time so that i can come back later.
@@ -27,9 +27,9 @@ It is a crowdsourcing application for web and android(mobile) clients.
             * **(US-1.4)**As a user I want to share my profile in social media so that people know about who I am as a ProjectNameUser
         * *Creating Profile*
             * **(US-1.5)**As a user I want to create a profile so that I have a summary about me for other users
-            * `If I am an unregistered user olden than 12 years old, I can create a profile`
-            * `Every user has to have a unique username.`
-            * `Usernames shouldn't include any spaces.
+                * `If I am an unregistered user olden than 12 years old, I can create a profile`
+                * `Every user has to have a unique username.`
+                * `Usernames shouldn't include any spaces.`
             * **(US-1.6)**As a introvert user I want to keep my profile completely open only to the my followers so that others cant't see my profile.  
     * **(US-2)**As a user I want to see other users' profiles so that I can know different kind of people
         * *Seeing Others' Profile Page*
@@ -38,16 +38,16 @@ It is a crowdsourcing application for web and android(mobile) clients.
             * **(US-2.3)**As a user I want to see mostly contributed topics of him/her so that i can learn interests.            
         * *Following Request*
             * **(US-2.4)**As a PersonaFR I want to send a following request to a user so I can see his full profile and contributions in case of they are not public.
-            * `If I am a registered user aiming to follow someone, I can send a following request to any user`
+                * `If I am a registered user aiming to follow someone, I can send a following request to any user`
         * *Sending Message*
-            * **(US-2.3)**As a PersonaSM I want to send a message to any user so that I can concact with them
-            * `Registered/Unregistered user messages with permissions here`
+            * **(US-2.5)**As a PersonaSM I want to send a message to any user so that I can concact with them
+                * `Registered/Unregistered user messages with permissions here`
     * **(US-3)**As a PersonaR I want to search users' profiles so that I can contact them, follow them, and see contents
         * *Search by Usernames/Names*
             * **(US-3.1)**As a PersonaSBU I want to search users with their usernames so that I can find users which I know their usernames/names
         * *Search by Locations*
             * **(US-3.2)**As a PersonaSBL I want to search users with their location so that I can find any users in a specific location mostly around me, my school/office/home
-            * `If I am a registered user who has his location updated in his profile, I can search all contributions around me and see their summary on a geographical map`
+                * `If I am a registered user who has his location updated in his profile, I can search all contributions around me and see their summary on a geographical map`
        * *Search by Interests*
             * **(US-3.3)**As a PersonaSBU I want to search users with their interests so that I can find users similar interests with mine.
     * **(US-4)**As a PersonaS I want to share my profile in social medias so that they know about what I am doing
