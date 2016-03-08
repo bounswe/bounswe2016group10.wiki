@@ -30,3 +30,11 @@ In addition to Tumblr our project is offering some more features which are;
 _* People can make searches in our system in any case like tags, people, location etc._  
 _* In addition to ordinary contributions people can ask about anything they wonder._  
 _* People can reach any related post about a subject on our system or web easily._
+
+* ***QUORA***
+Quora is a question-and-answer website in which users can ask, answer or edit questions. Quora evaluates answers and questions. It is simply a Q&A site and users do this collaboratively. 
+
+Although Quora and our project is similar in a way that they both has collaborative backbone and consist of users contributions, there will be some differences. 
+- First of all Quora is simple Q&A site whereas in our site users can have posts different than questions and does it in a more social media style.
+- In our site users contributions is mostly a combination of other social medias and like collaborative filtering of information/views of the wisdom of the crowds.
+- Ours is rather conceptually more charming)
