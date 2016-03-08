@@ -25,5 +25,5 @@ Common Social Media Sites to Look For:
     In addition to Tumblr our system is offering some more features which are;  
 
        _* People can make searches in our system in any case like tags, people, location etc._  
-       _* In addition to ordinary contributions people can ask about anything they wonder._
+       _* In addition to ordinary contributions people can ask about anything they wonder._  
        _* People can reach any related post about a subject on our system or web easily._
