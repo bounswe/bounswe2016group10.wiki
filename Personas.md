@@ -1,7 +1,5 @@
 List of personas of the Project.
 
-Remember to use the "preferred image size" for personas, that is **128*128**
-
 NAME | PICTURE | DETAILS | GOAL
 --- | --- | ---- | ----
 Persona1 | ![](https://cdn2.iconfinder.com/data/icons/ios-7-style-metro-ui-icons/128/MetroUI_OS_Android.png)| Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas luctus varius diam, laoreet placerat ipsum cursus pulvinar. Praesent dignissim diam ac libero interdum, condimentum dignissim metus maximus. | Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed finibus ac felis at ullamcorper.
