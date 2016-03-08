@@ -85,18 +85,25 @@ It is a crowdsourcing application for web and android(mobile) clients.
 * **FOLLOWING**
     * **(US-11)**As a PersonaF I want to follow users and contents
         * *Following Contents*
-            * **(US-11.1)As a PersonaFC I want to follow contents so that I can see the status of them whenever I need
+            * **(US-11.1)**As a PersonaFC I want to follow contents so that I can see the status of them whenever I need
         * *Following Users*
-            * **(US-11.2)As a PersonaFU I want to follow users so that I can access their contributions easily
+            * **(US-11.2)**As a PersonaFU I want to follow users so that I can access their contributions easily
 * **SUBSCRIPTION FOR SYSTEM**
+    * **(US-12)**As a PersonaSFS I want to subscribe to the system so that I can be notified about new features, updates of the system
+        * *Cancelling Subscription*
+            * **(US-12.1)**As a PersonaCS I want to cancel my subscription whenever I want so that I do not get notifications from the system anymore.
+                * `In order to subscribe to the system, being a registered user is enough for me`
 * **SIGN UP**
     * **(US-12)**As a PersonaSU I want to sign up to the system so that I can follow easily what's happening at the site.
-        * ` Person want to sign up must be older than 12`
-        * ` Person have to give name, nickname, birth date and at least one contact info`
-        * ` Person must create a password which does not include nickname and part of birth date and, contains at least one uppercase letter and number` 
-        * ` Person have to read and accept the terms and conditions`
+        * ` User wants to sign up must be older than 12`
+        * ` User has to give name, nickname, birth date and at least one contact info`
+        * ` User must create a password which does not include nickname and part of birth date and, contains at least one uppercase letter and number` 
+        * ` User has to read and accept the terms and conditions`
+        * *Account Activation*
+            * **(US-12.1)**As a PersonaAA I want to activate my account by getting an e-mail address I provided while signing up so that I know that my account is safe as long as I am the owner of that e-mail address.
 * **LOGIN**
     * **(US-13)**As a registered PersonaLI I want to login to the system via different devices so that I can learn the news at the site immediately.
+        * `While logging in, I can see the final status of the login process with a response such as successful/wrong username-password/username-e-mail not found`
         * **(US-13.1)** As a registered PersonaLT I want to see the link for forgotten password in the login page so that I can reach my profile even if I cannot remember my password.
 * **ADMINISTARATING**
     * **(US-14)**As a PersonaAdmin I want to delete any contribution which does not satisfy the rules of contributions described in terms and conditions
