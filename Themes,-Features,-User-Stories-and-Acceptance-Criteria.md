@@ -82,9 +82,15 @@ It is a crowdsourcing application for web and android(mobile) clients.
 * **LOCALIZATION OF APPLICATION/CLIENT**
     * **(US-11)**As a PersonaL I need to see the application/client in my native language so that I can understand it
 * **FOLLOWING**
+    * **(US-12)**As a PersonaF I want to follow users and contents
+        * *Following Contents*
+            * **(US-12.1)As a PersonaFC I want to follow contents so that I can see the status of them whenever I need
+        * *Following Users*
+            * **(US-12.2)As a PersonaFU I want to follow users so that I can access their contributions easily
 * **SUBSCRIPTION FOR SYSTEM**
 * **SIGN UP**
-* **LOG IN**
+    * **(US-13)**As a PersonaSU I want to sign up to the system.
+* **LOGIN**
+    * **(US-14)**As a registered PersonaLI I want to login to the system
 * **ADMINISTARATING**
-
-to be continued...
+    * **(US-15)**As a PersonaAdmin I want to delete any contribution which does not satisfy the rules of contributions described in terms and conditions
