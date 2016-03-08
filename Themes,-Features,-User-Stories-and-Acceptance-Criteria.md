@@ -97,7 +97,9 @@ It is a crowdsourcing application for web and android(mobile) clients.
         * ` Person must create a password which does not include nickname and part of birth date and, contains at least one uppercase letter and number` 
         * ` Person have to read and accept the terms and conditions`
 * **LOGIN**
-    * **(US-14)**As a registered PersonaLI I want to login to the system
+    * **(US-14)**As a registered PersonaLI I want to login to the system via different devices so that I can learn the news at the site immediately.
+        * **(US-14.1)** As a registered PersonaLT I want to see the link for forgotten password in the login page so that I can reach my profile even if I cannot remember my password.
+* **ADMINISTARATING**
 * **ADMINISTARATING**
     * **(US-15)**As a PersonaAdmin I want to delete any contribution which does not satisfy the rules of contributions described in terms and conditions
 * **CONTRIBUTION STATISTICS**
