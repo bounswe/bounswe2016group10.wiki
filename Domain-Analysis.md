@@ -20,6 +20,8 @@ Common Social Media Sites to Look For:
 
 * ***TUMBLR***  
 
+![](https://www.google.com.tr/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjE_p7j2bHLAhXIxRQKHUVXD08QjRwIBw&url=https%3A%2F%2Ftwitter.com%2Ftheistumblr&psig=AFQjCNG_K0trqPd0y4OD4fhQxfTxRGfwDA&ust=1457547511212401)
+
     Tumblr is a social networking web page which consists of so many blogs. The purpose of Tumblr is that You can create a blog and share whatever you want. Tumblr is working in tandem with other social networking sites. Therefore, you can make quotations from other platforms. You can also follow others' blogs and see what they share. In addition, you can make comments on users' contents and react to them.  
     
     The difference between our project and Tumblr is that in Tumblr people have blogs and they share contents on their blogs. However, in our project people have profiles and they share contents on their profiles. Our project has all other features of Tumblr.
