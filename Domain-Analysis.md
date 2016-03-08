@@ -19,6 +19,13 @@ Common Social Media Sites to Look For:
 
 
 * <img src="https://b.thumbs.redditmedia.com/yK_6r3YinYWZqCLBZCiwLylDjFyKmXXOmjQXXC6-vIA.jpg" height="30" width="30"> ***Reddit***
+    * **General Description**
+It is an entertainment and a scoial news networking service which allows its users to contribute contents such as reference links to other contents or directly pure text content written by the user himself. It has a voting up/down system for contributions. It uses a categorization system to group the contents as areas of interest, and call this "subreddits". These subreddits are like games
+    * **Differences**
+    * **Similarities**
+    * **Why Our Product**
+
+Bla bla bla
 * <img src="https://pbs.twimg.com/profile_images/485947845308993537/elFCA2UC_400x400.png" height="30" width="30"> ***TUMBLR***    
 
 Tumblr is a social networking web page which consists of so many blogs. The purpose of Tumblr is that You can create a blog and share whatever you want. Tumblr is working in tandem with other social networking sites. Therefore, you can make quotations from other platforms. You can also follow others' blogs and see what they share. In addition, you can make comments on users' contents and react to them.  
