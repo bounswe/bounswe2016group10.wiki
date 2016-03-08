@@ -27,15 +27,15 @@ It is a crowdsourcing application for web and android(mobile) clients.
             * **(US-1.4)** As a registered user I want to share my profile in social media so that people know about who I am as a ProjectNameUser
         * *Creating Profile*
             * **(US-1.5)** As a user I want to create a profile so that I have a summary about me for other users
-                * `If I am an unregistered user olden than 12 years old, I can create a profile`
+                * `If I am an unregistered user older than 12 years old, I can create a profile`
                 * `Every user has to have a unique username.`
                 * `Usernames shouldn't include any spaces.`
-            * **(US-1.6)** As an introvert user I want to keep my profile completely open only to the my followers so that others cant't see my profile.  
+            * **(US-1.6)** As an introvert user I want to keep my profile completely open only to the my followers so that others can't see my profile.  
     * **(US-2)** As a user I want to see other users' profiles so that I can know different kind of people
         * *Seeing Others' Profile Page*
             * **(US-2.1)**As a user I want to see any contributions of a user so that I can learn what are his/her interests.
-            * **(US-2.2)**As a user I want to see followers and followings of him/her so that i can have an idea about friends.
-            * **(US-2.3)**As a user I want to see mostly contributed topics of him/her so that i can learn interests.            
+            * **(US-2.2)**As a user I want to see followers and followings of him/her so that I can have an idea about friends.
+            * **(US-2.3)**As a user I want to see mostly contributed topics of him/her so that I can learn interests.            
         * *Following Request*
             * **(US-2.4)**As a registered user I want to send a following request to a user so I can see his full profile and contributions in case of they are not public.
                 * `If I am a registered user aiming to follow someone, I can send a following request to any user`
