@@ -22,6 +22,8 @@ Common Social Media Sites to Look For:
 It is an entertainment and a scoial news networking service which allows its users to contribute contents such as reference links to other contents or directly pure text content written by the user himself. It has a voting up/down system for contributions. It uses a categorization system to group the contents as areas of interest, and call this "subreddits". These subreddits are like games
         * An example subreddit page:
         ![Subreddit](http://i.imgur.com/ASeY86D.jpg)
+        * An example profile page:
+        ![Reddit Profile](http://i.imgur.com/7vwXpzm.png)
     * **Differences**
         * As our service supports mapping the contents, Reddit does not!
     * **Similarities**
