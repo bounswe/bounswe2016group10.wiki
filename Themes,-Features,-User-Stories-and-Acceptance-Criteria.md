@@ -42,64 +42,63 @@ It is a crowdsourcing application for web and android(mobile) clients.
         * *Sending Message*
             * **(US-2.5)**As a PersonaSM I want to send a message to any user so that I can concact with them
                 * `Registered/Unregistered user messages with permissions here`
-    * **(US-3)**As a PersonaR I want to search users' profiles so that I can contact them, follow them, and see contents
-        * *Search by Usernames/Names*
-            * **(US-3.1)**As a PersonaSBU I want to search users with their usernames so that I can find users which I know their usernames/names
-        * *Search by Locations*
-            * **(US-3.2)**As a PersonaSBL I want to search users with their location so that I can find any users in a specific location mostly around me, my school/office/home
-                * `If I am a registered user who has his location updated in his profile, I can search all contributions around me and see their summary on a geographical map`
-       * *Search by Interests*
-            * **(US-3.3)**As a PersonaSBU I want to search users with their interests so that I can find users similar interests with mine.
-    * **(US-4)**As a PersonaS I want to share my profile in social medias so that they know about what I am doing
+    * **(US-3)**As a PersonaS I want to share my profile in social medias so that they know about what I am doing
         * *Sharing Profile*
             * `User can do it easily by a share button.`
 * **ADD CONTRIBUTION(CONTENT)**
-    * **(US-5)**As a PersonaC I want to post a contribution so that people know about it
+    * **(US-4)**As a PersonaC I want to post a contribution so that people know about it
         * *Asking Questions*
-            * **(US-5.1)**As a PersonaAQ I want to ask questions so that I can get answers from other users and get what I need
+            * **(US-4.1)**As a PersonaAQ I want to ask questions so that I can get answers from other users and get what I need
                 * *Editing Question*
-                    * **(US-5.1.1)**As a PersonaEQ I want to edit my question so that I can correct the content if I made a mistake while asking
+                    * **(US-4.1.1)**As a PersonaEQ I want to edit my question so that I can correct the content if I made a mistake while asking
                         * `I can not edit a question after it has been answered by a user `
         * *Answering Questions*
-            * **(US-5.2)**As a PersonaAQ I want to answer a question so that I can help all users who are interested in the answer of it.
+            * **(US-4.2)**As a PersonaAQ I want to answer a question so that I can help all users who are interested in the answer of it.
                 * *Editing Answer*
-                    * **(US-5.2.1)**As a PersonaEA I want edit my answer anytime so that I can edit/remove/update my content in the answer in case of they have wrong, not up-to-date contents.
+                    * **(US-4.2.1)**As a PersonaEA I want edit my answer anytime so that I can edit/remove/update my content in the answer in case of they have wrong, not up-to-date contents.
                         * `I can edit my anwers many times, involving to change the whole content of it`
        * *Sharing Content*
-            * **(US-5.3)**As a PersonaSC I want to share my contents on other platforms so that more people can follow my contents.
+            * **(US-4.3)**As a PersonaSC I want to share my contents on other platforms so that more people can follow my contents.
         
 * **SEARCH**
-    * **(US-6)**As a PersonaS I want to search a content so that I can find what I look for
+    * **(US-5)**As a PersonaS I want to search a content so that I can find what I look for
         * *Searching by Type of Content*
-            * **(US-6.1)** As a PersonaS I want to search for contents having type of "news" so that I will only deal with the news related to that topic.
+           * **(US-5.1)** As a PersonaS I want to search for contents having type of "news" so that I will only deal with the news related to that topic.
+        * *Search by Usernames/Names*
+            * **(US-5.2)**As a PersonaSBU I want to search users with their usernames so that I can find users which I know their usernames/names.
+        * *Search by Locations*
+            * **(US-5.3)**As a PersonaSBL I want to search users with their location so that I can find any users in a specific location mostly around me, my school/office/home.
+                * `If I am a registered user who has his location updated in his profile, I can search all contributions around me and see their summary on a geographical map`
+       * *Search by Interests*
+            * **(US-5.4)**As a PersonaSBU I want to search users with their interests so that I can find users similar interests with mine.
 * **CONTENT LOCATION MAPPING**
-    * **(US-7)**As a PersonaCLM I want to see most recommended topics for me which are somehow related to a geographical location on the map so that I can see the content distribution on the map to decide where to make some action.
+    * **(US-6)**As a PersonaCLM I want to see most recommended topics for me which are somehow related to a geographical location on the map so that I can see the content distribution on the map to decide where to make some action.
 * **QUESTIONS**
-    * **(US-8)**As a PersonaQ I want to ask questions so that other users can answer my question by supplying reference links, media, description etc...
-        * **(US-8.1)**As a PersonaQ I want to edit my questions so that I can notify other users about my satisfaction of the given answers.
+    * **(US-7)**As a PersonaQ I want to ask questions so that other users can answer my question by supplying reference links, media, description etc...
+        * **(US-7.1)**As a PersonaQ I want to edit my questions so that I can notify other users about my satisfaction of the given answers.
 * **RATING CONTENT**
-    * **(US-9)**As a PersonaR I want to rate the contributions so that I can show my opinion about that contribution
+    * **(US-8)**As a PersonaR I want to rate the contributions so that I can show my opinion about that contribution
 * **RECOMMENDATION OF USER/CONTENT/TAG**
-    * **(US-10)**As a PersonaR I need recommendations about the contents so that I can find interesting contents for myself
+    * **(US-9)**As a PersonaR I need recommendations about the contents so that I can find interesting contents for myself
 * **LOCALIZATION OF APPLICATION/CLIENT**
-    * **(US-11)**As a PersonaL I need to see the application/client in my native language so that I can understand it
+    * **(US-10)**As a PersonaL I need to see the application/client in my native language so that I can understand it
 * **FOLLOWING**
-    * **(US-12)**As a PersonaF I want to follow users and contents
+    * **(US-11)**As a PersonaF I want to follow users and contents
         * *Following Contents*
-            * **(US-12.1)As a PersonaFC I want to follow contents so that I can see the status of them whenever I need
+            * **(US-11.1)As a PersonaFC I want to follow contents so that I can see the status of them whenever I need
         * *Following Users*
-            * **(US-12.2)As a PersonaFU I want to follow users so that I can access their contributions easily
+            * **(US-11.2)As a PersonaFU I want to follow users so that I can access their contributions easily
 * **SUBSCRIPTION FOR SYSTEM**
 * **SIGN UP**
-    * **(US-13)**As a PersonaSU I want to sign up to the system so that I can follow easily what's happening at the site.
+    * **(US-12)**As a PersonaSU I want to sign up to the system so that I can follow easily what's happening at the site.
         * ` Person want to sign up must be older than 12`
         * ` Person have to give name, nickname, birth date and at least one contact info`
         * ` Person must create a password which does not include nickname and part of birth date and, contains at least one uppercase letter and number` 
         * ` Person have to read and accept the terms and conditions`
 * **LOGIN**
-    * **(US-14)**As a registered PersonaLI I want to login to the system via different devices so that I can learn the news at the site immediately.
-        * **(US-14.1)** As a registered PersonaLT I want to see the link for forgotten password in the login page so that I can reach my profile even if I cannot remember my password.
+    * **(US-13)**As a registered PersonaLI I want to login to the system via different devices so that I can learn the news at the site immediately.
+        * **(US-13.1)** As a registered PersonaLT I want to see the link for forgotten password in the login page so that I can reach my profile even if I cannot remember my password.
 * **ADMINISTARATING**
-    * **(US-15)**As a PersonaAdmin I want to delete any contribution which does not satisfy the rules of contributions described in terms and conditions
+    * **(US-14)**As a PersonaAdmin I want to delete any contribution which does not satisfy the rules of contributions described in terms and conditions
 * **CONTRIBUTION STATISTICS**
-    * **(US-16)** As a PersonaCS I want to know that how many people see my contribution so that I can figure out how many people are interested in my contributions.
+    * **(US-15)** As a PersonaCS I want to know that how many people see my contribution so that I can figure out how many people are interested in my contributions.
