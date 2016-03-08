@@ -19,7 +19,7 @@ It is a crowdsourcing application for web and android(mobile) clients.
                  * `If I am a registered user I can edit my profile.`
                  * `I can upload such format of images regardless of their sizes (.jpeg, .jpg, .png, .gif)`
                  * Editing Contacts and Personal Information
-                 * `I can select my location from a geographical map for my location information`
+                     * `I can select my location from a geographical map for my location information`
         * *Deleting Profile*
             * **(US-1.2)**As a user I want to delete my profile aiming that not to use application/client anymore
             * **(US-1.3)**As a user I want to freeze my profile for some time so that i can come back later.
