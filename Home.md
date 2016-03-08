@@ -7,7 +7,6 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 ### [[Project Definition|Project Definition]]
 ### [[Themes/Features/User Stories/Acceptance Criteria|Themes, Features, User Stories and Acceptance Criteria]]
 ### [[Personas|Personas]]
-### [[User Stories|User Stories]]
 ### [[Domain Analysis|Domain Analysis]]
 
 
