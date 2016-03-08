@@ -5,7 +5,6 @@ Prepare a domain analysis document. It involves searching for similar existing a
 Common Social Media Sites to Look For:
 
 + [Quora](https://www.quora.com)
-+ [Reddit](https://www.reddit.com)
 + [Twitter](https://www.twitter.com)
 + [Facebook](https://www.facebook.com)
 + [Pinterest](https://www.pinterest.com)
@@ -18,6 +17,8 @@ Common Social Media Sites to Look For:
 + [Vox](https://www.vox.com)
 + [Delicious](https://www.delicious.com)
 
+
+* <img src="https://b.thumbs.redditmedia.com/yK_6r3YinYWZqCLBZCiwLylDjFyKmXXOmjQXXC6-vIA.jpg" height="30" width="30">***Reddit***
 * ***TUMBLR***  
 ![](https://pbs.twimg.com/profile_images/485947845308993537/elFCA2UC_400x400.png)  
 
