@@ -5,7 +5,7 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 ###[[What do we do this semester?|What do we do this semester?]]
 
 ### [[Project Definition|Project Definition]]
-### [[Themes and Features|Themes and Features]]
+### [[Themes and Features|Themes, Features, User Stories and Acceptance Criteria]]
 ### [[Personas|Personas]]
 ### [[User Stories|User Stories]]
 ### [[Domain Analysis|Domain Analysis]]
