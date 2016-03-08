@@ -32,16 +32,13 @@ It is an entertainment and a scoial news networking service which allows its use
         * Advanced search algorithms based on "subreddits" which are area of interests
     * **Why Our Product** We serve the data of the internet to users being aware of what the user looks for exactly with the power of a search engine and the intelligence of a human being.   
 * <img src="https://pbs.twimg.com/profile_images/485947845308993537/elFCA2UC_400x400.png" height="30" width="30"> ***TUMBLR***    
-
+    * **General Description**
 Tumblr is a social networking web page which consists of so many blogs. The purpose of Tumblr is that You can create a blog and share whatever you want. Tumblr is working in tandem with other social networking sites. Therefore, you can make quotations from other platforms. You can also follow others' blogs and see what they share. In addition, you can make comments on users' contents and react to them.  
-
-The difference between our project and Tumblr is that in Tumblr people have blogs and they share contents on their blogs. However, in our project people have profiles and they share contents on their profiles. Our project has all other features of Tumblr.  
-
-In addition to Tumblr our project is offering some more features which are;  
-
-_* People can make searches in our system in any case like tags, people, location etc._  
-_* In addition to ordinary contributions people can ask about anything they wonder._  
-_* People can reach any related post about a subject on our system or web easily._
+    * **Differences**
+        * The difference between our project and Tumblr is that in Tumblr people have blogs and they share contents on their blogs. However, in our project people have profiles and they share contents on their profiles. Our project has all other features of Tumblr. In addition to Tumblr our project is offering some more features which are;
+        * People can make searches in our system in any case like tags, people, location etc.
+        * In addition to ordinary contributions people can ask about anything they wonder.
+        * People can reach any related post about a subject on our system or web easily.
 
 * ***QUORA***
     * **General Description**
@@ -70,9 +67,9 @@ Tsu is a social media network built,  most similar to Facebook . If you’ve eve
 
 As we all know they are like definitions of social media. But these sites is like combination of feeds from users that have very sophisticated profile. In general individuals share their thoughts in different ways. We can say they are collaborative but they do not aim this. 
 
-- On the other hand our site is based on collaborative sharing of information all over the web by interests of users. 
-- In our site contents are more important than individuals and their profiles. 
-- Everyone can contribute and edit or warn or highlight contents. Semantics are real crucial in our project.
+    * On the other hand our site is based on collaborative sharing of information all over the web by interests of users. 
+    * In our site contents are more important than individuals and their profiles. 
+    * Everyone can contribute and edit or warn or highlight contents. Semantics are real crucial in our project.
 
 
 * ***Linkedin***
