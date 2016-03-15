@@ -8,6 +8,7 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 ### [[Themes/Features/User Stories/Acceptance Criteria|Themes, Features, User Stories and Acceptance Criteria]]
 ### [[Personas|Personas]]
 ### [[Domain Analysis|Domain Analysis]]
+### [[Requirements|Requirements]]
 
 
 ## Group members
