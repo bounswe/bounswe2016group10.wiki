@@ -8,17 +8,17 @@
   * 1.1.2. Login
     * 1.1.2.1. The users shall enter their username and password to login to the system.
     * 1.1.2.2. The users entering 10 wrong password consecutively has to re-activate their accounts via a confirmation e-mail.
-  * 1.1.3.Profile
+  * 1.1.3. Profile
     * 1.1.3.1 The users shall be able to add personal information to their profiles.
   * 1.1.4. Contribution
-    * 1.1.4.1.  The users shall be able to contribute content to the system.
+    * 1.1.4.1. The users shall be able to contribute content to the system.
     * 1.1.4.2. The users shall be able to search contents.
     * 1.1.4.3. The users shall be able to vote.
     * 1.1.4.4. Voting contributions shall be done both positively and negatively. 
   * 1.1.5. Tagging
     * 1.1.5.1. The users shall be able to tag their contributions.
-    * 1.1.5.2.The users shall be able to follow tags.
-    * 1.1.5.3.The users shall be able to relate tags.
+    * 1.1.5.2. The users shall be able to follow tags.
+    * 1.1.5.3. The users shall be able to relate tags.
     * 1.1.5.4. The users shall be able to see the most popular tags in an hour. 
  * **1.2. SYSTEM REQUIREMENTS**
   * 1.2.1. Database
@@ -29,7 +29,7 @@
     * 1.2.2.1. The system shall have a graphical user interface.
   * 1.2.3. Localization
     * 1.2.3.1. The system shall be able to respond to its users in their native language
-    * 1.2.3.1.The system shall be able to support the languages : English and Turkish
+    * 1.2.3.1. The system shall be able to support the languages : English and Turkish
   * 1.2.4. Standards Compliance
     *1.2.4.1. The system shall 
   * 1.2.5. Search
@@ -43,7 +43,7 @@
     * 1.2.6.6. The system shall keep statistics of contributions.
   * 1.2.7. Recommendation 
     * 1.2.7.1. The system shall recommend contributions to user.
-    * 1.2.7.2.The system shall recommend tags to user.
+    * 1.2.7.2. The system shall recommend tags to user.
  * **1.3. TAG MAPPING REQUIREMENTS**
    * 1.3.1. The system shall be able to relate all contents with respect to their tags
    * 1.3.2. The system shall be able to 
