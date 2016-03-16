@@ -15,6 +15,7 @@
     * 1.1.4.2. The users shall be able to search contents.
     * 1.1.4.3. The users shall be able to vote.
     * 1.1.4.4. Voting contributions shall be done both positively and negatively. 
+    * 1.1.4.5. The users shall be able to invite friends via e-mail,facebook,twitter.
   * 1.1.5. Tagging
     * 1.1.5.1. The users shall be able to tag their contributions.
     * 1.1.5.2. The users shall be able to follow tags.
@@ -34,6 +35,7 @@
     * 1.2.4.1. The system shall 
   * 1.2.5. Search
     * 1.2.5.1. The system shall allow users and guests to search contributions.
+    * 1.2.5.2. The system shall provide users  advance filtering. 
   * 1.2.6. Contribution
     * 1.2.6.1. All contributions shall be able to be searched by tags
     * 1.2.6.2. All contributions shall be able to be answered.
@@ -83,3 +85,4 @@
 * **Contribution**: Any content added to the system by the registered users
 * **Vote**: Action of liking a content by a user
 * **Valid Username**: Unique username that has at least 8 characters .It must be consist of a-z, A-Z, 0-9 or symbols
+* **Advance Filtering**: Search options according to date,location,and occupation of the person who created the case.
