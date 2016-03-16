@@ -16,6 +16,7 @@
 * [[Meeting-1|#1 Meeting   15.02.16]]
 * [[Meeting-2|#2 Meeting   07.03.16]]
 * [[Meeting-3|#3 Meeting   14.03.16]]
+* [[Meeting-4|#4 Meeting   16.03.16]]
 
 ## Group Members
 
