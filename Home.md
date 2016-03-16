@@ -2,8 +2,6 @@
 
 This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
-###[[What do we do this semester?|What do we do this semester?]]
-
 * [[Requirement Analysis| Requirement Analysis]]
 * [[Responsibility Assignment Matrix | Responsibility Assignment Matrix ]]
 * [[Communication Plan |Communication Plan ]]
