@@ -31,7 +31,7 @@
     * 1.2.3.1. The system shall be able to respond to its users in their native language
     * 1.2.3.1. The system shall be able to support the languages : English and Turkish
   * 1.2.4. Standards Compliance
-    *1.2.4.1. The system shall 
+    * 1.2.4.1. The system shall 
   * 1.2.5. Search
     * 1.2.5.1. The system shall allow users and guests to search contributions.
   * 1.2.6. Contribution
