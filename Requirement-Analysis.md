@@ -1,10 +1,10 @@
 # 1. FUNCTIONAL REQUIREMENTS
  * **1.1. USER REQUIREMENTS**
    * 1.1.1 Signup
-    * 1.1.1.1. The system shall require new users to fill a signup form and submit it.
-    * 1.1 1.2. The users shall have a unique and valid username.
-    * 1.1 1.3. The users shall have a  password.
-    * .4. 1.4. The users shall activate their profile via e-mail confirmation.
+     * 1.1.1.1. The system shall require new users to fill a signup form and submit it.
+     * 1.1.1.2. The users shall have a unique and valid username.
+     * 1.1.1.3. The users shall have a  password.
+     * 1.1.1.4. The users shall activate their profile via e-mail confirmation.
   * 1.1.2. Login
     * 1.1.2.1. The users shall enter their username and password to login to the system.
     * 1.1.2.2. The users entering 10 wrong password consecutively has to re-activate their accounts via a confirmation e-mail.
