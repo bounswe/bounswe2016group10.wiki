@@ -59,6 +59,7 @@
    * 2.2.1. The system shall respond to requests within 1 second.
    * 2.2.2. The system shall have a storage capacity up to 150 TB.
    * 2.2.3. The system shall send an activation mail for registered users in 1 minute
+   * 2.2.4. The system shall work 7 days 24 hours except the maintenance periods
  * 2.3. RELIABILITY
    * 2.3.1. The system shall recover its last state that it was at the moment of crash.
    * 2.3.2. The system shall handle excessive storage usage. 
@@ -81,3 +82,4 @@
 * **Profile**: An interface or storage part in which the users’ information are stored and represented
 * **Contribution**: Any content added to the system by the registered users
 * **Vote**: Action of liking a content by a user
+* **Valid Username**: Unique username that has at least 8 characters .It must be consist of a-z, A-Z, 0-9 or symbols
