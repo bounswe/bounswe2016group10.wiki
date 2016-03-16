@@ -48,7 +48,8 @@
     * 1.2.7.2. The system shall recommend tags to user.
  * **1.3. TAG MAPPING REQUIREMENTS**
    * 1.3.1. The system shall be able to relate all contents with respect to their tags
-   * 1.3.2. The system shall be able to 
+   * 1.3.2. The system shall be able to display populartiy of tags.
+   * 1.3.3. The system shall be able to display relation between tags.
  * **1.4. ADMINISTRATOR REQUIREMENTS**
    * 1.4.1. The system shall allow administrators to delete contributions.
    * 1.4.2. The system shall allow administrators to ban user accounts.
