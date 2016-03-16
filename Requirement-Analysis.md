@@ -71,7 +71,8 @@
    * 2.3.1. The system shall recover its last state that it was at the moment of crash.
    * 2.3.2. The system shall handle excessive storage usage. 
  * 2.4. AVAILABILITY
-   * 2.4.1. The users shall be able to enter the system by using different platforms.
+   * 2.4.1.The users shall be able to enter the system from a smart phone, tablet or pc.
+   * 2.4.2 The website should support most recent versions of Google Chrome, Mozilla Firefox, Opera, Internet Explorer, Safari browsers.
  * 2.5. MAINTAINABILITY
    * 2.5.1. The system shall have low complexity of base code (always less than N^3)
 
