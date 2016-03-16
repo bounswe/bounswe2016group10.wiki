@@ -10,12 +10,14 @@
     * 1.1.2.2. The users entering 10 wrong password consecutively has to re-activate their accounts via a confirmation e-mail.
   * 1.1.3. Profile
     * 1.1.3.1 The users shall be able to add personal information to their profiles.
+    * 1.1.3.2 The users shall be able to invite friends via e-mail,facebook,twitter.
   * 1.1.4. Contribution
     * 1.1.4.1. The users shall be able to contribute content to the system.
     * 1.1.4.2. The users shall be able to search contents.
     * 1.1.4.3. The users shall be able to vote.
     * 1.1.4.4. Voting contributions shall be done both positively and negatively. 
-    * 1.1.4.5. The users shall be able to invite friends via e-mail,facebook,twitter.
+    * 1.1.4.5. The users shall be able to comment contents.
+    * 1.1.4.6. The users shall be able to report a story as spam, advertisement etc. to help remove it.
   * 1.1.5. Tagging
     * 1.1.5.1. The users shall be able to tag their contributions.
     * 1.1.5.2. The users shall be able to follow tags.
@@ -37,12 +39,14 @@
     * 1.2.5.1. The system shall allow users and guests to search contributions.
     * 1.2.5.2. The system shall provide users  advance filtering. 
   * 1.2.6. Contribution
-    * 1.2.6.1. All contributions shall be able to be searched by tags
-    * 1.2.6.2. All contributions shall be able to be answered.
-    * 1.2.6.3. All contributions shall be able to be sharable by all users and guests.
-    * 1.2.6.4. All contributions shall be able to be editable.
-    * 1.2.6.5. All contributions shall be able to votable.
-    * 1.2.6.6. The system shall keep statistics of contributions.
+    * 1.2.6.1. Contributions shall be able to be searched by tags
+    * 1.2.6.2. Contributions shall be able to be answered.
+    * 1.2.6.3. Contributions shall be able to be sharable by all users and guests.
+    * 1.2.6.4. Contributions shall be able to be editable.
+    * 1.2.6.5. Contributions shall be able to votable.
+    * 1.2.6.6. Contributions shall be able to contain exterior links.
+    * 1.2.6.6. Contributions shall be uneditable after it is posted.
+    * 1.2.6.7. The system shall keep statistics of contributions.
   * 1.2.7. Recommendation 
     * 1.2.7.1. The system shall recommend contributions to user.
     * 1.2.7.2. The system shall recommend tags to user.
