@@ -4,11 +4,10 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 
 ###[[What do we do this semester?|What do we do this semester?]]
 
-### [[Project Definition|Project Definition]]
-### [[Themes/Features/User Stories/Acceptance Criteria|Themes, Features, User Stories and Acceptance Criteria]]
-### [[Personas|Personas]]
-### [[Domain Analysis|Domain Analysis]]
-### [[Requirements|Requirements]]
+* [[Requirement Analysis| Requirement Analysis]]
+* [[Responsibility Assignment Matrix | Responsibility Assignment Matrix ]]
+* [[Communication Plan |Communication Plan ]]
+* [[Initial Plan | Initial Plan]]
 
 
 ## Group members
