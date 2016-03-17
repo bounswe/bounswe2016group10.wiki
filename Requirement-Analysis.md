@@ -49,10 +49,10 @@
     * 1.2.6.6. Contents shall be uneditable after it is posted.
     * 1.2.6.7. The system shall keep statistics of contents.
   * 1.2.7. Recommendation 
-    * 1.2.7.1. The system shall recommend contents to user.
+    * 1.2.7.1. The system shall recommend contributions to user.
     * 1.2.7.2. The system shall recommend tags to user.
  * **1.3. TAG MAPPING REQUIREMENTS**
-   * 1.3.1. The system shall be able to relate all contents with respect to their tags
+   * 1.3.1. The system shall be able to relate all contributions with respect to their tags
    * 1.3.2. The system shall be able to display populartiy of tags.
    * 1.3.3. The system shall be able to display relation between tags.
  * **1.4. ADMINISTRATOR REQUIREMENTS**
