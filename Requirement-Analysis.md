@@ -39,24 +39,24 @@
   * 1.2.5. Search
     * 1.2.5.1. The system shall allow users and guests to search contributions.
     * 1.2.5.2. The system shall provide users  advance filtering. 
-  * 1.2.6. Contribution
-    * 1.2.6.1. Contributions shall be able to be searched by tags
-    * 1.2.6.2. Contributions shall be able to be answered.
-    * 1.2.6.3. Contributions shall be able to be sharable by all users and guests.
-    * 1.2.6.4. Contributions shall be able to be editable.
-    * 1.2.6.5. Contributions shall be able to votable.
-    * 1.2.6.6. Contributions shall be able to contain exterior links.
-    * 1.2.6.6. Contributions shall be uneditable after it is posted.
-    * 1.2.6.7. The system shall keep statistics of contributions.
+  * 1.2.6. Content
+    * 1.2.6.1. Contents shall be able to be searched by tags
+    * 1.2.6.2. Contents shall be able to be answered.
+    * 1.2.6.3. Contents shall be able to be sharable by all users and guests.
+    * 1.2.6.4. Contents shall be able to be editable.
+    * 1.2.6.5. Contents shall be able to votable.
+    * 1.2.6.6. Contents shall be able to contain exterior links.
+    * 1.2.6.6. Contents shall be uneditable after it is posted.
+    * 1.2.6.7. The system shall keep statistics of contents.
   * 1.2.7. Recommendation 
-    * 1.2.7.1. The system shall recommend contributions to user.
+    * 1.2.7.1. The system shall recommend contents to user.
     * 1.2.7.2. The system shall recommend tags to user.
  * **1.3. TAG MAPPING REQUIREMENTS**
    * 1.3.1. The system shall be able to relate all contents with respect to their tags
    * 1.3.2. The system shall be able to display populartiy of tags.
    * 1.3.3. The system shall be able to display relation between tags.
  * **1.4. ADMINISTRATOR REQUIREMENTS**
-   * 1.4.1. The system shall allow administrators to delete contributions.
+   * 1.4.1. The system shall allow administrators to delete contents.
    * 1.4.2. The system shall allow administrators to ban user accounts.
 
 # 2. NONFUNCTIONAL REQUIREMENTS
