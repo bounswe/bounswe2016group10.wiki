@@ -14,8 +14,8 @@
   * 1.1.4. Contribution
     * 1.1.4.1. The users shall be able to contribute content to the system.
     * 1.1.4.2. The users shall be able to search contents.
-    * 1.1.4.3. The users shall be able to vote.
-    * 1.1.4.4. Voting contributions shall be done both positively and negatively. 
+    * 1.1.4.3. The users shall be able to vote contents.
+    * 1.1.4.4. Voting contributions shall be able to done positively or negatively. 
     * 1.1.4.5. The users shall be able to comment contents.
     * 1.1.4.6. The users shall be able to report a story as spam, advertisement etc. to help remove it.
   * 1.1.5. Tagging
