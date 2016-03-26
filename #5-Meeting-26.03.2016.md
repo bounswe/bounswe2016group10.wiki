@@ -26,6 +26,6 @@ Online meeting via Google Hangouts
 * Initialization of the diagrams will be done by these members and they will be reviewed by all group members on Monday.
    - Use case diagram (Adding 2 substantial cases) : Tuna
    - Class diagram : Evin, Osman
-   - Activity diagram: Furkan, 
-   - Sequence diagram: Korhan, 
+   - Activity diagram: Furkan, Korhan
+   - Sequence diagram: Batuhan, Ismet 
 * Korhan will give us a brief lecture on Project Libre 
