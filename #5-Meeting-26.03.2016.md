@@ -7,6 +7,8 @@ Online meeting via Google Hangouts
 
 ## **Attendees**
 * [[Furkan Kavukçu|Furkan Kavukçu]]
+* [[İsmet Koralay|İsmet Koralay]]
+* [[Batuhan Demir|Batuhan Demir]]
 * [[Tuna Han Salih Meral|Tuna Han Salih Meral]]
 * [[Evin Pınar Örnek|Evin Pınar Örnek]]
 * [[Korhan Çağın Geboloğlu|Korhan Çağın Geboloğlu]]
