@@ -12,9 +12,9 @@
 According to the assignment definition, we are supposed to design these diagrams:
 _"    1. Use Case Diagram– All use cases, at least 2 substantial cases that are elaborated with actors, description, data, stimulus, response, and comments.
      2. Class Diagram – All classes relevant to your project._
-     _3. Activity Diagram – The overall behavior of your system._
-     _4. Sequence Diagrams –at least 3 sequence diagrams for adding new content, semantic_
-_tagging, and searching."_
+     3. Activity Diagram – The overall behavior of your system._
+     4. Sequence Diagrams –at least 3 sequence diagrams for adding new content, semantic_
+tagging, and searching."_
 
 ### Class Diagram
 * All the types are defined in this diagram such as a class, an interface, a data type or a component.
