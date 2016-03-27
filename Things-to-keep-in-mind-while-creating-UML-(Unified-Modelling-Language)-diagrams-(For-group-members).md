@@ -10,11 +10,11 @@
      - Dynamic (Behavioral) : Shows the relationships between objects, how they change and interact with each other. Includes activity diagrams, sequence diagrams and state diagrams.
 
 According to the assignment definition, we are supposed to design these diagrams:
-"    1. Use Case Diagram– All use cases, at least 2 substantial cases that are elaborated with actors, description, data, stimulus, response, and comments.
+     1.  Use Case Diagram– All use cases, at least 2 substantial cases that are elaborated with actors, description, data, stimulus, response, and comments.
      2. Class Diagram – All classes relevant to your project.
      3. Activity Diagram – The overall behavior of your system.
      4. Sequence Diagrams –at least 3 sequence diagrams for adding new content, semantic
-tagging, and searching."
+tagging, and searching.
 
 ### Class Diagram
 * All the types are defined in this diagram such as a class, an interface, a data type or a component.
