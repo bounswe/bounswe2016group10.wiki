@@ -12,6 +12,7 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 ## Diagrams
 * [[Sequence Diagrams | SEQUENCE DIAGRAMS]]
 * [[Activity Diagrams | Activity Diagram]]
+* [[Use Cases and Diagrams | Use Cases and Diagrams]]
 
 
 ## Group members
