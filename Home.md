@@ -8,6 +8,8 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 * [[Responsibility Assignment Matrix | Responsibility Assignment Matrix ]]
 * [[Communication Plan |Communication Plan ]]
 * [[Initial Plan | Initial Plan]]
+  * ***Diagrams***
+* [[Sequence Diagrams | SEQUENCE DIAGRAMS]]
 
 
 ## Group members
