@@ -10,6 +10,8 @@
 * [[Responsibility Assignment Matrix | Responsibility Assignment Matrix ]]
 * [[Communication Plan |Communication Plan ]]
 * [[Initial Plan | Initial Plan]]
+  * ***Diagrams***
+* [[Sequence Diagrams | SEQUENCE DIAGRAMS]]
 
 ## Meeting Notes
 
