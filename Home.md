@@ -9,6 +9,7 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 * [[Initial Plan | Initial Plan]]
 
 ## Diagrams
+* [[Class Diagram | Class Diagram]]
 * [[Sequence Diagrams | SEQUENCE DIAGRAMS]]
 * [[Activity Diagrams | Activity Diagram]]
 * [[Use Cases and Diagrams | Use Cases and Diagrams]]
