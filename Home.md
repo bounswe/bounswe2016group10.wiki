@@ -2,7 +2,6 @@
 
 This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
-* [[Things to keep in mind while creating UML (Unified Modelling Language) diagrams (For group members)|Things to keep in mind while creating UML (Unified Modelling Language) diagrams (For group members)]]
 * [[Project Definition|Project Definition]]
 * [[Requirement Analysis| Requirement Analysis]]
 * [[Responsibility Assignment Matrix | Responsibility Assignment Matrix ]]
