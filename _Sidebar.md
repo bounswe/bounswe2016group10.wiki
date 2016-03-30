@@ -7,9 +7,14 @@
 * [[Personas|Personas]]
 * [[Domain Analysis|Domain Analysis]]
 * [[Requirement Analysis| Requirement Analysis]]
+
+## Planning 
+
 * [[Responsibility Assignment Matrix | Responsibility Assignment Matrix ]]
 * [[Communication Plan |Communication Plan ]]
 * [[Initial Plan | Initial Plan]]
+
+## Diagrams
 * [[Use Cases and Diagrams | Use Cases and Diagrams]]
 * [[Sequence Diagrams | SEQUENCE DIAGRAMS]]
 * [[Activity Diagrams | Activity Diagram]]
