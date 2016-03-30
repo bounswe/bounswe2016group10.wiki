@@ -32,6 +32,8 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 * [[Meeting-3|#3 Meeting   14.03.16]]
 * [[Meeting-4|#4 Meeting   16.03.16]]
 * [[Meeting-5|#5 Meeting 26.03.2016]]
+* [[Customer Meeting 1|#Customer Meeting 1 29.03.2016]]
+
 
 ## References
 
