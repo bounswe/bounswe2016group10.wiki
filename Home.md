@@ -10,6 +10,7 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 * [[Initial Plan | Initial Plan]]
   * ***Diagrams***
 * [[Sequence Diagrams | SEQUENCE DIAGRAMS]]
+* [[Activity Diagrams | Activity Diagram]]
 
 
 ## Group members
