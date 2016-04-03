@@ -12,7 +12,7 @@
   * User can follow tags.
   * User can see popular tags.
   * User can relate tags.
-![S.D#1 Semantic Tagging](http://i.hizliresim.com/E82l1A.png)
+[![S.D#1 Semantic Tagging](http://i.hizliresim.com/E82l1A.png)](http://i.hizliresim.com/E82l1A)
 
 ## S.D#2 Searching ##
 
@@ -26,7 +26,7 @@
 **Postconditions:**
   * Actors see exactly what they are looking for.
   * Actors see similar results.
-![S.D#2 Searching](http://i.hizliresim.com/y5jdkL.png)
+[![S.D#2 Searching](http://i.hizliresim.com/y5jdkL.png)](http://i.hizliresim.com/y5jdkL)
 
 ## S.D#3 Adding  New Content ##
 
@@ -40,4 +40,4 @@
 **Postconditions:**
   * Users successfully create contents in the system.
   * New contributions is tagged with tags.
-![S.D#3 Adding  New Content](http://i.hizliresim.com/MpRYmg.png)
+[![S.D#3 Adding  New Content](http://i.hizliresim.com/MpRYmg.png)](http://i.hizliresim.com/MpRYmg)
