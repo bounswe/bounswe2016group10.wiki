@@ -10,3 +10,5 @@
 [Osman Nuri KAR](https://github.com/bounswe/bounswe2016group10/issues/32)
 
 [Batuhan Demir](https://github.com/bounswe/bounswe2016group10/issues/33)
+
+[Evin Pinar Ornek](https://github.com/bounswe/bounswe2016group10/issues/38)
