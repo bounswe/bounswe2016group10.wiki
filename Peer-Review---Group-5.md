@@ -6,3 +6,5 @@
 [İsmet Koralay](https://github.com/bounswe/bounswe2016group10/issues/36)
 
 [Tuna Han Salih Meral](https://github.com/bounswe/bounswe2016group10/issues/37)
+
+[Osman Nuri KAR](https://github.com/bounswe/bounswe2016group10/issues/32)
