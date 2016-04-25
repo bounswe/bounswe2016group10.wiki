@@ -36,6 +36,7 @@
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
 1 | explanation of test case | --- | if the system should give response to user write it in here | --- | --- | if necessary 
+2 | explanation of test case | --- | if the system should give response to user write it in here | --- | --- | if necessary 
 
 ### Postcondition(s)
 *//
@@ -43,4 +44,3 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 *//
 
 // if there is no precondition , delete that part 
-
