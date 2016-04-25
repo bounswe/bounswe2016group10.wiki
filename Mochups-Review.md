@@ -37,5 +37,10 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 --- | --- | --- | --- | --- | --- | ---
 1 | explanation of test case | --- | if the system should give response to user write it in here | --- | --- | if necessary 
 
+### Postcondition(s)
+*//
 
+*//
+
+// if there is no precondition , delete that part 
 
