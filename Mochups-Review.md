@@ -141,6 +141,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 ### Precondition(s)
 * User must be logged in.
+* Title (havalar ısındı) in this case is  used in a post mostly with recommended tags(weather,summer,hot) . 
 
 ### Steps
 
