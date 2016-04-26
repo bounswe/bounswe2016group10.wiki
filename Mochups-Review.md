@@ -116,7 +116,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 --- | --- | --- | --- | --- | --- | ---
 1 | User enters the web site | --- | Home page of the web site is displayed | --- | --- | 
 2 | User click the sign in button | --- | The signin page is displayed | --- | --- | 
-3 | User enters is username(or e-mail) and password | --- | if both username and password is correct his homepage is displayed if not "wrong username or password" is displayed and return to sign in page | --- | --- | 
+3 | User enters his username(or e-mail) and password | --- | if both username and password is correct his homepage is displayed if not "wrong username or password" is displayed and return to sign in page | --- | --- | 
 
 ### Postcondition(s)
 *The users entering 10 wrong password consecutively has to re-activate their accounts via a confirmation e-mail.
