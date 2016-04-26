@@ -2,11 +2,10 @@
 
 This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
+* [[Test Cases | Test Cases]]
 * [[Guide for Developers|Guide for Developers]]
 
 * [[Project Definition|Project Definition]]
-
-* [[Test Cases | Test Cases]]
 * [[Requirement Analysis| Requirement Analysis]]
 * [[Mockups|Mockups]]
 * [[Peer Review - Group 5|Peer Review - Group 5]]
