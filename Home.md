@@ -4,7 +4,6 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 
 * [[Test Cases | Test Cases]]
 * [[Guide for Developers|Guide for Developers]]
-
 * [[Project Definition|Project Definition]]
 * [[Requirement Analysis| Requirement Analysis]]
 * [[Mockups|Mockups]]
