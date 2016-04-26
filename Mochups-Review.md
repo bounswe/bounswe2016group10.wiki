@@ -183,8 +183,6 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 ### Steps
 
---- part, dont touch it
-
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
 1 | User finds and click the search bar |  | Some of the most popular searches are displayed under the search bar | --- | --- | 
