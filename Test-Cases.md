@@ -3,19 +3,19 @@
  
 **Reference to Requirement : 1.1.1**
 
-**Module Name :** //Place to relavent to test case
+**Module Name :** Registration
 
 **Case Priority :** High
 
-**Case Title :** Registration 
+**Case Title :** Registration to System 
 
 **Test Case Design By:** Furkan Kavukçu
 
 **Test Case Design Date:** 26.04.2016
 
-**Test Executed By:** //participant execute the test 
+**Test Executed By:**  
 
-**Test Execution Date:** //when you add result of testcase to github
+**Test Execution Date:** 
 
 ### Precondition(s)
 * User  enters an unique and valid username.
@@ -39,7 +39,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
  
 **Reference to Requirement :** 1.1.2
 
-**Module Name :** //Place to relavent to test case
+**Module Name :** Login
 
 **Case Priority :** High
 
@@ -49,9 +49,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Test Case Design Date:** 26.04.2016
 
-**Test Executed By:** //participant execute the test 
+**Test Executed By:** 
 
-**Test Execution Date:** //when you add result of testcase to github
+**Test Execution Date:** 
 
 ### Precondition(s)
 * Users  enter their username and password to login to the system.
@@ -75,7 +75,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
  
 **Reference to Requirement : 1.1.4.1**
 
-**Module Name :** //Place to relavent to test case
+**Module Name :** Contributions
 
 **Case Priority :** High
 
@@ -85,9 +85,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Test Case Design Date:** 26.04.2016
 
-**Test Executed By:** //participant execute the test 
+**Test Executed By:**
 
-**Test Execution Date:** //when you add result of testcase to github
+**Test Execution Date:**
 
 ### Precondition(s)
 * User is logged in.
@@ -112,7 +112,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
  
 **Reference to Requirement :** 1.2.4
 
-**Module Name :** //Place to relavent to test case
+**Module Name :** Searching
 
 **Case Priority :** High
 
@@ -122,9 +122,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Test Case Design Date:** // 26.04.2016
 
-**Test Executed By:** //participant execute the test 
+**Test Executed By:** 
 
-**Test Execution Date:** //when you add result of testcase to github
+**Test Execution Date:**
 
 ### Precondition(s)
 *User is registered and logged in.
@@ -142,7 +142,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
  
 **Reference to Requirement : 1.1.4.3**
 
-**Module Name :** //Place to relavent to test case
+**Module Name :** Contributions
 
 **Case Priority :** Low
 
@@ -152,9 +152,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Test Case Design Date:** 26.04.2016
 
-**Test Executed By:** //participant execute the test 
+**Test Executed By:** 
 
-**Test Execution Date:** //when you add result of testcase to github
+**Test Execution Date:** 
 
 ### Precondition(s)
 
@@ -177,7 +177,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
  
 **Reference to Requirement : 1.1.5.4**
 
-**Module Name :** //Place to relavent to test case
+**Module Name :** Main page
 
 **Case Priority :** Medium
 
@@ -187,9 +187,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Test Case Design Date:** 26.04.2016
 
-**Test Executed By:** //participant execute the test 
+**Test Executed By:**  
 
-**Test Execution Date:** //when you add result of testcase to github
+**Test Execution Date:** 
 
 ### Precondition(s)
 
@@ -208,7 +208,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
  
 **Reference to Requirement : 1.1.5.3**
 
-**Module Name :** //Place to relavent to test case
+**Module Name :** Tags
 
 **Case Priority :** Low
 
@@ -218,9 +218,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Test Case Design Date:** 26.04.2016
 
-**Test Executed By:** //participant execute the test 
+**Test Executed By:** 
 
-**Test Execution Date:** //when you add result of testcase to github
+**Test Execution Date:** 
 
 ### Precondition(s)
 
@@ -244,7 +244,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
  
 **Reference to Requirement : 1.1.4.8**
 
-**Module Name :** //Place to relavent to test case
+**Module Name :** Contribution
 
 **Case Priority :** Low
 
@@ -254,9 +254,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Test Case Design Date:** 26.04.2016
 
-**Test Executed By:** //participant execute the test 
+**Test Executed By:** 
 
-**Test Execution Date:** //when you add result of testcase to github
+**Test Execution Date:** 
 
 ### Precondition(s)
 
