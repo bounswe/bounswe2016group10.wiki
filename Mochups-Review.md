@@ -188,7 +188,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
 1 | User finds and click the search bar |  | Some of the most popular searches are displayed under the search bar | --- | --- | 
-2 | User types a keyword or a topic | "Penelope" | The most relevant searches are displayed below the search bar | --- | --- | 
+2 | User types a keyword | "Penelope" | The most relevant searches are displayed below the search bar | --- | --- | 
 3 | User chooses one of the relevants and click on it | "Penelope Cruz" | The Choice of user is displayed in the search bar | --- | --- |  
 4 | User clicks search or press enter | --- | The page about the choise is displayed | --- | --- | 
 
