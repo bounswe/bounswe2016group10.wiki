@@ -81,7 +81,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 2 | User enters his username. | "aliTen" | --- | --- | --- | ---
 3 | User enters his password. | "129as-c" | --- | --- | --- | ---
 4 | User enters his e-mail. | --- | "mustafa@boun.edu.tr"  | --- | --- | ---
-5 | User confirm his informations. | --- | --- | Confirmation e-mail is sent to the user.| --- | ---
+5 | User confirm his informations. | --- | Confirmation e-mail is sent to the user. | --- | --- | ---
 ### Postcondition(s)
 * User must activate his account via confirmation link.
 
