@@ -105,7 +105,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 **Test Execution Date:** //when you add result of testcase to github
 
 ### Precondition(s)
-
+* The users shall enter their username and password to login to the system.
 
 ### Steps
 
