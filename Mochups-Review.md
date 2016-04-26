@@ -142,21 +142,20 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 ### Precondition(s)
 * User must be logged in.
 
-
-
 ### Steps
 
 
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
 1 | User clicks create post. | --- | --- | New contribution page is displayed. | --- | ---
-2 | User . | --- | Registration form is displayed. | --- | --- | ---
-3 | User enters his username. | "aliTen" | --- | --- | --- | ---
-4 | User enters his password. | "129as-c" | --- | --- | --- | ---
-5 | User enters his e-mail. | --- | "mustafa@boun.edu.tr"  | --- | --- | ---
-6 | User clicks ok. | --- | --- | Confirmation e-mail is sent to the user.| --- | ---
+2 | User enters title. | "Havalar ısındı" | --- | --- | --- | ---
+3 | User enters a content. | "Havalar ısındı deyip şortla çıkıyoruz akşama yağmur yağıyor bu ne biçim iş." | --- | --- | --- | ---
+4 | User adds related tags. | "#thugweather #summer " | --- | --- | --- | ---
+5 | User submits his post. | --- | ---  | New post added to the system with related tags. Relation between tags become stronger and popularity of tags rearranged. | --- | ---
+
 ### Postcondition(s)
-* User must activate his account via confirmation link.
+
+* Post must be able to seen under thugweather and summer titles as well.
 
 
 
