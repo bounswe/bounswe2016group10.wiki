@@ -116,7 +116,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 2 | User enters  sign in page. | --- | The signin page is displayed | --- | --- | 
 3 | User enters his username. | "subCom" | --- | --- | --- | 
 4 | User enters his password. | "32sk12" | --- | --- | --- | 
-5 | User confirms his username and password. | --- | --- | User is logged in as subCom | --- | 
+5 | User confirms his username and password. | --- | User is logged in as subCom | --- | --- | 
 
 ### Postcondition(s)
 *The users entering 10 wrong password consecutively has to re-activate their accounts via a confirmation e-mail.
