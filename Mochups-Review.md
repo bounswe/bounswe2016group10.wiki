@@ -77,12 +77,11 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
-1 | User enters the site. | --- | --- | Home page is displayed. | --- | ---
-2 | User clicks signup. | --- | Registration form is displayed. | --- | --- | ---
-3 | User enters his username. | "aliTen" | --- | --- | --- | ---
-4 | User enters his password. | "129as-c" | --- | --- | --- | ---
-5 | User enters his e-mail. | --- | "mustafa@boun.edu.tr"  | --- | --- | ---
-6 | User clicks ok. | --- | --- | Confirmation e-mail is sent to the user.| --- | ---
+1 | User enters signup page. | --- | Registration form is displayed. | --- | --- | ---
+2 | User enters his username. | "aliTen" | --- | --- | --- | ---
+3 | User enters his password. | "129as-c" | --- | --- | --- | ---
+4 | User enters his e-mail. | --- | "mustafa@boun.edu.tr"  | --- | --- | ---
+5 | User confirm his informations. | --- | --- | Confirmation e-mail is sent to the user.| --- | ---
 ### Postcondition(s)
 * User must activate his account via confirmation link.
 
@@ -113,9 +112,52 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
-1 | User enters the web site | --- | Home page of the web site is displayed | --- | --- | 
-2 | User click the sign in button | --- | The signin page is displayed | --- | --- | 
-3 | User enters his username(or e-mail) and password | --- | if both username and password is correct his homepage is displayed if not "wrong username or password" is displayed and return to sign in page | --- | --- | 
+1 | User enters the web site. | --- | Home page of the web site is displayed | --- | --- | 
+2 | User enters  sign in page. | --- | The signin page is displayed | --- | --- | 
+3 | User enters his username. | "subCom" | --- | --- | --- | 
+4 | User enters his password. | "32sk12" | --- | --- | --- | 
+5 | User confirms his username and password. | --- | --- | User is logged in as subCom | --- | 
 
 ### Postcondition(s)
 *The users entering 10 wrong password consecutively has to re-activate their accounts via a confirmation e-mail.
+
+# Test Case ID : TC_AddCont
+ 
+**Reference to Requirement : 1.1.4.1**
+
+**Module Name :** //Place to relavent to test case
+
+**Case Priority :** High
+
+**Case Title :** Adding contribution 
+
+**Test Case Design By:** Furkan Kavukçu
+
+**Test Case Design Date:** 26.04.2016
+
+**Test Executed By:** //participant execute the test 
+
+**Test Execution Date:** //when you add result of testcase to github
+
+### Precondition(s)
+* User must be logged in.
+
+
+
+### Steps
+
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User clicks create post. | --- | --- | New contribution page is displayed. | --- | ---
+2 | User . | --- | Registration form is displayed. | --- | --- | ---
+3 | User enters his username. | "aliTen" | --- | --- | --- | ---
+4 | User enters his password. | "129as-c" | --- | --- | --- | ---
+5 | User enters his e-mail. | --- | "mustafa@boun.edu.tr"  | --- | --- | ---
+6 | User clicks ok. | --- | --- | Confirmation e-mail is sent to the user.| --- | ---
+### Postcondition(s)
+* User must activate his account via confirmation link.
+
+
+
+
