@@ -173,7 +173,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 ### Postcondition(s)
 * Vote of the user will be changed in the system if the user want to change his vote.
 
-# Test Case ID : TC_Rec
+# Test Case ID : TC_Show
  
 **Reference to Requirement : 1.1.5.4**
 
