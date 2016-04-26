@@ -95,9 +95,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Case Title :** Login
 
-**Test Case Design By:** 
+**Test Case Design By:** İsmet Koralay
 
-**Test Case Design Date:** 
+**Test Case Design Date:** 26.04.2016
 
 **Test Executed By:** //participant execute the test 
 
@@ -167,9 +167,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Case Title :** A user searchs for a topic or keyword
 
-**Test Case Design By:** // participant design 
+**Test Case Design By:** // İsmet Koralay
 
-**Test Case Design Date:** // when you add design to github
+**Test Case Design Date:** // 26.04.2016
 
 **Test Executed By:** //participant execute the test 
 
