@@ -96,9 +96,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Case Title :** Login
 
-**Test Case Design By:** İsmet Koralay
+**Test Case Design By:** 
 
-**Test Case Design Date:** 26.04.2016
+**Test Case Design Date:** 
 
 **Test Executed By:** //participant execute the test 
 
