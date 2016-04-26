@@ -157,6 +157,40 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 * Post must be able to seen under thugweather and summer titles as well.
 
+# Test Case ID : TC_Sea
+ 
+**Reference to Requirement :** 1.2.4
+
+**Module Name :** //Place to relavent to test case
+
+**Case Priority :** High
+
+**Case Title :** A user searchs for a topic or keyword
+
+**Test Case Design By:** // participant design 
+
+**Test Case Design Date:** // when you add design to github
+
+**Test Executed By:** //participant execute the test 
+
+**Test Execution Date:** //when you add result of testcase to github
+
+### Precondition(s)
+*The user shall be registered and logged in.
+*The user shall be able to contribute content to the system.
+
+
+
+### Steps
+
+--- part, dont touch it
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User finds and click the search bar |  | Some of the most popular searches are displayed under the search bar | --- | --- | 
+2 | User types a keyword or a topic | "Penelope" | The most relevant searches are displayed below the search bar | --- | --- | 
+3 | User chooses one of the relevants and click on it | "Penelope Cruz" | The Choice of user is displayed in the search bar | --- | --- |  
+4 | User clicks search or press enter | --- | The page about the choise is displayed | --- | --- | 
 
 
 
