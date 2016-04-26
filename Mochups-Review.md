@@ -55,9 +55,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Case Title :** Registration 
 
-**Test Case Design By:** // participant design 
+**Test Case Design By:** Furkan Kavukçu
 
-**Test Case Design Date:** // when you add design to github
+**Test Case Design Date:** 26.04.2016
 
 **Test Executed By:** //participant execute the test 
 
