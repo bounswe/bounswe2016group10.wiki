@@ -2,7 +2,7 @@
 
 This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
-*[[Guide for Developers|Guide for Developers]]
+* [[Guide for Developers|Guide for Developers]]
 
 * [[Project Definition|Project Definition]]
 * [[Requirement Analysis| Requirement Analysis]]
