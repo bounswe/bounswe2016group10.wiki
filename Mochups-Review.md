@@ -44,3 +44,44 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 *//
 
 // if there is no precondition , delete that part 
+
+# Test Case ID : TC_Reg
+ 
+**Reference to Requirement : 1.1.1**
+
+**Module Name :** //Place to relavent to test case
+
+**Case Priority :** High
+
+**Case Title :** Registration 
+
+**Test Case Design By:** // participant design 
+
+**Test Case Design Date:** // when you add design to github
+
+**Test Executed By:** //participant execute the test 
+
+**Test Execution Date:** //when you add result of testcase to github
+
+### Precondition(s)
+* User must have an unique and valid username.
+
+* User must enter a password.
+
+* User must activate their account via e-mail confirmation.
+
+
+
+### Steps
+
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User enters the site. | --- | --- | Home page is displayed. | --- | ---
+2 | User clicks signup. | --- | Registration form is displayed. | --- | --- | ---
+3 | User enters his username. | "aliTen" | --- | --- | --- | ---
+4 | User enters his password. | "129as-c" | --- | --- | --- | ---
+5 | User enters his e-mail. | --- | "mustafa@boun.edu.tr"  | --- | --- | ---
+6 | User clicks ok. | --- | --- | Confirmation e-mail is sent to the user.| --- | ---
+### Postcondition(s)
+* User must activate his account via confirmation link.
