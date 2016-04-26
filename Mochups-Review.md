@@ -64,12 +64,9 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 **Test Execution Date:** //when you add result of testcase to github
 
 ### Precondition(s)
-* User must have an unique and valid username.
+* User  enters an unique and valid username.
 
-* User must enter a password.
-
-* User must activate their account via e-mail confirmation.
-
+* User  enters a password atleast 6 character.
 
 
 ### Steps
@@ -82,8 +79,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 3 | User enters his password. | "129as-c" | --- | --- | --- | ---
 4 | User enters his e-mail. | --- | "mustafa@boun.edu.tr"  | --- | --- | ---
 5 | User confirm his informations. | --- | Confirmation e-mail is sent to the user. | --- | --- | ---
-### Postcondition(s)
-* User must activate his account via confirmation link.
+6 | User uses confirmation link. | --- | New account is activated. | --- | --- | ---
 
 # Test Case ID : TC_Log
  
@@ -104,7 +100,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 **Test Execution Date:** //when you add result of testcase to github
 
 ### Precondition(s)
-* The users shall enter their username and password to login to the system.
+* Users  enter their username and password to login to the system.
 
 ### Steps
 
@@ -140,7 +136,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 **Test Execution Date:** //when you add result of testcase to github
 
 ### Precondition(s)
-* User must be logged in.
+* User is logged in.
 * Title (havalar ısındı) in this case is  used in a post mostly with recommended tags(weather,summer,hot) . 
 
 ### Steps
@@ -156,7 +152,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 ### Postcondition(s)
 
-* Post must be able to seen under thugweather and summer titles as well.
+* Post is able to seen under thugweather and summer titles as well.
 
 # Test Case ID : TC_Sea
  
@@ -177,19 +173,52 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 **Test Execution Date:** //when you add result of testcase to github
 
 ### Precondition(s)
-*The user shall be registered and logged in.
-*The user shall be able to contribute content to the system.
-
-
+*User is registered and logged in.
 
 ### Steps
 
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
-1 | User finds and click the search bar |  | Some of the most popular searches are displayed under the search bar | --- | --- | 
+1 | User finds and click the search bar | --- | Some of the most popular searches are displayed under the search bar | --- | --- | 
 2 | User types a keyword | "Champions" | The most relevant searches are displayed below the search bar | --- | --- | 
 3 | User chooses one of the relevants and click on it | "Champions League" | The Choice of user is displayed in the search bar | --- | --- |  
 4 | User clicks search or press enter | --- | The page about the choise is displayed | --- | --- | 
+
+# Test Case ID : TC_Vote
+ 
+**Reference to Requirement : 1.1.4.3**
+
+**Module Name :** //Place to relavent to test case
+
+**Case Priority :** Low
+
+**Case Title :** Voting a contribution
+
+**Test Case Design By:** Furkan Kavukçu
+
+**Test Case Design Date:** 26.04.2016
+
+**Test Executed By:** //participant execute the test 
+
+**Test Execution Date:** //when you add result of testcase to github
+
+### Precondition(s)
+
+* User is  logged in.
+* Post exist in the system.
+* User isn't vote the post before.
+
+### Steps
+
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User enters a content page. | --- | Content is displayed. | --- | --- | ---
+2 | User gives his vote between 1 to 5. | --- | The vote added to the system and average vote of the current post is updated. | --- | --- | ---
+
+### Postcondition(s)
+* Vote of the user will be changed in the system if the user want to change his vote.
+
 
 
 
