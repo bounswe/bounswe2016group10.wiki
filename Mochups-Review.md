@@ -219,6 +219,105 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 ### Postcondition(s)
 * Vote of the user will be changed in the system if the user want to change his vote.
 
+# Test Case ID : TC_Rec
+ 
+**Reference to Requirement : 1.1.5.4**
 
+**Module Name :** //Place to relavent to test case
+
+**Case Priority :** Medium
+
+**Case Title :** Show popular topics
+
+**Test Case Design By:** Batuhan Demir
+
+**Test Case Design Date:** 26.04.2016
+
+**Test Executed By:** //participant execute the test 
+
+**Test Execution Date:** //when you add result of testcase to github
+
+### Precondition(s)
+
+* Users must be logged in.
+
+### Steps
+
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User enters the main page. | --- | Main page is displayed and most popular topics in an hour is shown. | --- | --- | ---
+### Postcondition(s)
+* Popular topics should be seen by users.
+
+# Test Case ID : TC_Rel
+ 
+**Reference to Requirement : 1.1.5.3**
+
+**Module Name :** //Place to relavent to test case
+
+**Case Priority :** Low
+
+**Case Title :** Relating existing tags
+
+**Test Case Design By:** Batuhan Demir
+
+**Test Case Design Date:** 26.04.2016
+
+**Test Executed By:** //participant execute the test 
+
+**Test Execution Date:** //when you add result of testcase to github
+
+### Precondition(s)
+
+* User is  logged in.
+* Posts exist in the system.
+* Posts have tags.
+
+### Steps
+
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User enters a discussion | Discussion has the tag "Yeni Anayasa" | Discussion is displayed. | --- | --- | ---
+2 | User clicks the add relation area. | --- | An popup screen that asks user to enter related tags and recommends similar topics to him. | --- | --- | ---
+3 | User either enters new tags or selects tags | Relate with the tag "1980 Anayasasi" | Topics are related with given tags and popup closes. | --- | --- | ---
+
+### Postcondition(s)
+* Tags are related and this effects recommendations.
+
+# Test Case ID : TC_Report
+ 
+**Reference to Requirement : 1.1.4.8**
+
+**Module Name :** //Place to relavent to test case
+
+**Case Priority :** Low
+
+**Case Title :** Report a contribution
+
+**Test Case Design By:** Batuhan Demir
+
+**Test Case Design Date:** 26.04.2016
+
+**Test Executed By:** //participant execute the test 
+
+**Test Execution Date:** //when you add result of testcase to github
+
+### Precondition(s)
+
+* User is logged in.
+
+### Steps
+
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User enters a discussion |---| Discussion is displayed. | --- | --- | ---
+2 | User sees an inappropriate content and clicks report the content area. | "U all looosers:DDD" | An popup form appears that asks user why this content is inappropriate with few possible reasons. | --- | --- | ---
+3 | User selects reasons or types a reason himself and sends the form .| --- | Report form gets in the server and moderators see it. | --- | --- | ---
+
+### Postcondition(s)
+* A confirmation is shown to the user who reports.
 
 
