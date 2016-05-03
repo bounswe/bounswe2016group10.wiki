@@ -1,6 +1,6 @@
 ### Development Environment
 
-1. JRE and JDK ([here](http://www.oracle.com/technetwork/java/javase/downloads/index.html) the latest versions)
+1. JRE and JDK ([here](http://www.oracle.com/technetwork/java/javase/downloads/index.html) the latest versions, 8.91)
 2. Eclipse IDE for Java EE Developers([here](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2))
 3. Add the following tools to Eclipse(by doing [this](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-127.htm))
      * Doxygen (a visual example for adding this is [here](https://github.com/theolind/mahm3lib/wiki/Integrating-Doxygen-with-Eclipse))
