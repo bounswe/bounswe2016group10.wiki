@@ -18,8 +18,9 @@ There is a link to our tomcat [homepage.](http://ec2-52-36-201-138.us-west-2.com
 
 
 -- There are some links I have used while setting the development environment on Mac:
-* http://obscuredclarity.blogspot.com.tr/2009/08/install-mysql-on-mac-os-x.html
-* http://stackoverflow.com/questions/7927854/start-mysql-server-from-command-line-on-mac-os-lion
-* http://dev.mysql.com/doc/refman/5.7/en/osx-installation-notes.html
-* http://stackoverflow.com/questions/6474775/setting-the-mysql-root-user-password-on-os-x
-* How to add path variables to bash : http://hathaway.cc/post/69201163472/how-to-edit-your-path-environment-variables-on-mac
+* Install mysql: [link](http://obscuredclarity.blogspot.com.tr/2009/08/install-mysql-on-mac-os-x.html)
+* Mysql command line start: [link](http://stackoverflow.com/questions/7927854/start-mysql-server-from-command-line-on-mac-os-lion )
+* Mysql installation notes: [link](http://dev.mysql.com/doc/refman/5.7/en/osx-installation-notes.html )
+* Mysql pass set up: [link](http://stackoverflow.com/questions/6474775/setting-the-mysql-root-user-password-on-os-x )
+* How to add path variables to bash : [link](http://hathaway.cc/post/69201163472/how-to-edit-your-path-environment-variables-on-mac )
+* Install tomcat: [link]( https://wolfpaulus.com/journal/mac/tomcat8/ )
