@@ -11,7 +11,8 @@
 6. Add the following plugins to Eclipse(by doing [this](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-127.htm))
      * Git version control system ([link](http://download.eclipse.org/egit/updates/))
      * Doxygen (a visual example for adding this is [here](https://github.com/theolind/mahm3lib/wiki/Integrating-Doxygen-with-Eclipse))
-     
+7. Add Jena Libraries. ([here](http://jena.apache.org/download/index.cgi))
+     * How to integrate with ([Eclipse](http://www.iandickinson.me.uk/articles/jena-eclipse-helloworld/)).
 
 There is a link to our tomcat [homepage.](http://ec2-52-36-201-138.us-west-2.compute.amazonaws.com:8080/group10/)
 
