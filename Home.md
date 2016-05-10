@@ -2,6 +2,7 @@
 
 This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
+* [[Project 7 Links | Project 7 Links]]
 * [[Test Cases | Test Cases]]
 * [[Guide for Developers|Guide for Developers]]
 * [[Mockups|Mockups]]
