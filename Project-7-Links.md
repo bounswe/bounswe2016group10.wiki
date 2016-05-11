@@ -1,2 +1,2 @@
-* Evin Pinar Ornek [here](http://ec2-52-36-201-138.us-west-2.compute.amazonaws.com:8080/Pinar352/Main)
+* Evin Pinar Ornek [Olympic Gold Medalist Swimmers - Genders](http://ec2-52-36-201-138.us-west-2.compute.amazonaws.com:8080/Pinar352/Main)
 * Tuna Han Salih Meral [Countries-Currencies-GDP per Capita](http://ec2-52-36-201-138.us-west-2.compute.amazonaws.com:8080/TunaHan/TunaHan)
