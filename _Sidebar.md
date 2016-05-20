@@ -20,6 +20,7 @@
 * [[Use Cases and Diagrams | Use Cases and Diagrams]]
 * [[Sequence Diagrams | SEQUENCE DIAGRAMS]]
 * [[Activity Diagrams | Activity Diagram]]
+* [[Class Diagram|Class Diagram]]
 
 ## Meeting Notes
 
