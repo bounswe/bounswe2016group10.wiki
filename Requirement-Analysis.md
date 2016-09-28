@@ -4,10 +4,8 @@
      * 1.1.1.1. The system shall require new users who wish to register to fill a signup form and submit it.
      * 1.1.1.2. Each user shall have a unique and valid username.
      * 1.1.1.3. Each user shall have a  password.
-     * 1.1.1.4. Each user shall activate their account via e-mail confirmation.
   * 1.1.2. Login
     * 1.1.2.1. The users shall enter their username and password to login to the system.
-    * 1.1.2.2. The users entering 10 wrong password consecutively has to re-activate their accounts via a confirmation e-mail.
   * 1.1.3. Profile
     * 1.1.3.1 The users shall be able to add personal information to their profiles.
     * 1.1.3.2 The users shall be able to invite friends via e-mail,facebook,twitter.
@@ -33,10 +31,9 @@
     * 1.2.2.1. The system shall be able to support the languages : English and Turkish
   * 1.2.3. Standards Compliance
     * 1.2.3.1. The system shall be able to support HTTP protocols
-    * 1.2.3.1. The website shall be able to support HTML5 standards
   * 1.2.4. Search
     * 1.2.4.1. The system shall allow users and guests to search contributions.
-    * 1.2.4.2. The system shall provide users  advance filtering. 
+    * 1.2.4.2. The system shall provide users advanced filtering. 
     * 1.2.4.3. The system shall do the search by semanticly over titles, comments, tags, links, and profile names.
   * 1.2.5. Content
     * 1.2.5.1. Contents shall be able to be searched by tags
@@ -47,11 +44,11 @@
     * 1.2.5.6. Contents shall be able to contain exterior links.
     * 1.2.5.7. Contents shall be uneditable after it is posted.
     * 1.2.5.8. The system shall keep statistics of contents.
-    * 1.2.5.9. The system shall evaluate contributions wrt like/dislike and correctness.
+    * 1.2.5.9. The system shall evaluate contributions with respect to like/dislike and correctness.
   * 1.2.6. Recommendation 
     * 1.2.6.1. The system shall recommend contributions to user.
     * 1.2.6.2. The system shall recommend tags to user.
-    * 1.2.6.3. The system shall recommend new topics/tags determined from contents have provided, when user wants to add new content.
+    * 1.2.6.3. The system shall recommend new topics/tags determined from contents provided, when user wants to add new content.
  * **1.3. TAG MAPPING REQUIREMENTS**
    * 1.3.1. The system shall be able to relate all contributions with respect to their tags
    * 1.3.2. The system shall be able to display populartiy of tags.
@@ -64,12 +61,11 @@
 # 2. NONFUNCTIONAL REQUIREMENTS
 
  * 2.1. SECURITY
-   * 2.1. The system shall have a ddos protection.
-   * 2.1. The system shall encrypt usernames and passwords as encrypted
+   * 2.1. The system shall have a SSL secured connection.
+   * 2.1. The system shall encrypt passwords
  * 2.2. PERFORMANCE
    * 2.2.1. The system shall respond to requests within 1 second.
    * 2.2.2. The system shall have a storage capacity up to 150 TB.
-   * 2.2.3. The system shall send an activation mail for registered users in 1 minute
    * 2.2.4. The system shall work 7 days 24 hours except the maintenance periods
  * 2.3. RELIABILITY
    * 2.3.1. The system shall recover its last state that it was at the moment of crash.
@@ -100,6 +96,4 @@
 * **Vote**: Action of liking a content by a user
 * **Valid Username**: Unique username that has at least 8 characters .It must be consist of a-z, A-Z, 0-9 or symbols
 * **Advance Filtering**: Search options according to date,location,and occupation of the person who created the case.
-* **DDoS Protection**: Capability of mitigating all types of DDoS attacks, targeting any type of online service
-* **DDoS**: Distributed Denial of Service attack, which targets systems' bandwidths and resources
 * **Website**: Web client part of the system
