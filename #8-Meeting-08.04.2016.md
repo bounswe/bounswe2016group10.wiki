@@ -19,7 +19,7 @@
 * Dividing tasks to members
 * Discussion about mockups
 
-# What should be done before Wednesday class 
+# What should be done before the end of the week
 * Mockups should be revised.
 * Requirements should be revised.
 * Figuring out which tools to be used in the project.
