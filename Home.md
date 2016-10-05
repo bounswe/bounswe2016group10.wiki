@@ -2,7 +2,6 @@
 
 This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
-* [[Project 7 Links | Project 7 Links]]
 * [[Test Cases | Test Cases]]
 * [[Guide for Developers|Guide for Developers]]
 * [[Mockups|Mockups]]
@@ -40,6 +39,8 @@ This is a course project for CmpE 352 which is a course of Computer Engineering 
 * [[Meeting-5|#5 Meeting 26.03.2016]]
 * [[Customer Meeting 1|Customer Meeting 1 29.03.2016]]
 * [[Meeting-7|#7 Meeting 08.04.2016]]
+* [[Meeting-8|#8 Meeting 28.09.2016]]
+* [[Meeting-9|#9 Meeting 05.10.2016]]
 
 
 ## References
