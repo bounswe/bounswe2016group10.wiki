@@ -8,7 +8,7 @@
     * 1.1.2.1. The users shall enter their username and password to login to the system.
   * 1.1.3. Profile
     * 1.1.3.1 The users shall be able to add personal information to their profiles.
-    * 1.1.3.2 The users shall be able to invite friends via e-mail,facebook,twitter.
+    * 1.1.3.2 The users should be able to invite friends via e-mail,facebook,twitter.
   * 1.1.4. Contribution
     * 1.1.4.1. The users shall be able to contribute content to the system.
     * 1.1.4.2. The users shall be able to search contents.
@@ -55,8 +55,8 @@
    * 1.3.3. The system shall be able to display relation between tags.
    * 1.3.4. The system shall visualize the content by making prioritized ones are bigger than others.
  * **1.4. ADMINISTRATOR REQUIREMENTS**
-   * 1.4.1. The system shall allow administrators to delete contents.
-   * 1.4.2. The system shall allow administrators to ban user accounts.
+   * 1.4.1. The system should allow administrators to delete contents.
+   * 1.4.2. The system should allow administrators to ban user accounts.
 
 # 2. NONFUNCTIONAL REQUIREMENTS
 
