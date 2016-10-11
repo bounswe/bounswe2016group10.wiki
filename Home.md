@@ -1,4 +1,4 @@
-# TagLife, the power of tagging 
+# TagLife, The Power of Tagging 
 
 This is a course project for CmpE 352& CmpE 451 which are a course of Computer Engineering department at Boğaziçi University. 
 
