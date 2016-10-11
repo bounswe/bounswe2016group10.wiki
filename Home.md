@@ -2,21 +2,20 @@
 
 This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
 
-* [[Test Cases | Test Cases]]
-* [[Mockups|Mockups]]
 
 ## Planning 
 
 * [[Responsibility Assignment Matrix | Responsibility Assignment Matrix ]]
 * [[Communication Plan |Communication Plan ]]
 * [[Initial Plan | Initial Plan]]
+* [[Test Cases | Test Cases]]
 
 ## Diagrams
 * [[Class Diagram | Class Diagram]]
 * [[Sequence Diagrams | SEQUENCE DIAGRAMS]]
 * [[Activity Diagrams | Activity Diagram]]
 * [[Use Cases and Diagrams | Use Cases and Diagrams]]
-
+* [[Mockups|Mockups]]
 
 ## Group members
 
