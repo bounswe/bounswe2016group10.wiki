@@ -1,6 +1,6 @@
-# CmpE 352 Group Project
+# TagLife, the power of tagging 
 
-This is a course project for CmpE 352 which is a course of Computer Engineering department at Boğaziçi University. 
+This is a course project for CmpE 352& CmpE 451 which are a course of Computer Engineering department at Boğaziçi University. 
 
 
 ## Planning 
