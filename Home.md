@@ -1,7 +1,10 @@
 # TagLife: The Power of Tagging 
 
-This is a course project for CmpE 352& CmpE 451 which are a course of Computer Engineering department at Boğaziçi University. 
+This is a course project for CmpE 352 & CmpE 451 which are a course of Computer Engineering department at Boğaziçi University. 
 
+## Recently Modified
+* [[Mockups|Mockups]]
+* [[Requirement Analysis| Requirement Analysis]]
 
 ## Planning 
 
