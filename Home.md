@@ -26,6 +26,10 @@ This is a course project for CmpE 352& CmpE 451 which are a course of Computer E
 * [[Evin Pınar Örnek|Evin Pınar Örnek]]
 * [[Korhan Çağın Geboloğlu|Korhan Çağın Geboloğlu]]
 * [[Furkan Kavukçu|Furkan Kavukçu]]
+* [[Mustafa Feyzioğlu|Mustafa Feyzioğlu]]
+* [[Ozan Kepenek|Ozan Kepenek]]
+
+
 
 ## Meetings
 
