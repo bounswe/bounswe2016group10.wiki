@@ -44,7 +44,7 @@
 * [[Tuna Han Salih Meral|Tuna Han Salih MERAL]]  
 * [[Furkan Kavukçu|Furkan Kavukçu]]  
 * [[Mustafa Feyzioglu|Mustafa Feyzioglu]]
-* [[Ozan|Ozan]]
+* [[Ozan Kepenek|Ozan Kepenek]]
 
 ## Research
 
