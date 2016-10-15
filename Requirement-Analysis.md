@@ -15,9 +15,8 @@
     * 1.1.4.3. The users shall be able to vote contents.
     * 1.1.4.4. Voting contributions shall be able to done positively or negatively. 
     * 1.1.4.5. The users shall be able to comment to contents.
-    * 1.1.4.6. The users shall be able to add comments to existing topics or comments.
-    * 1.1.4.7. The users shall be able to quote others' comments.
-    * 1.1.4.8. The users shall be able to report a story as spam, advertisement etc. to help remove it.
+    * 1.1.4.6. The users shall be able to add comments to existing topics.
+    * 1.1.4.7. The users shall be able to report a story as spam, advertisement etc. to help remove it.
   * 1.1.5. Tagging
     * 1.1.5.1. The users shall be able to tag their contributions.
     * 1.1.5.2. The users shall be able to follow tags.
@@ -25,12 +24,11 @@
     * 1.1.5.4. The users shall be able to see the most popular tags in an hour. 
  * **1.2. SYSTEM REQUIREMENTS**
   * 1.2.1. User Interface
-    * 1.2.1.1. The system shall have a graphical user interface.
-  * 1.2.2. Localization
-    * 1.2.2.1. The system shall be able to respond to its users in their native language
-    * 1.2.2.1. The system shall be able to support the languages : English and Turkish
-  * 1.2.3. Standards Compliance
-    * 1.2.3.1. The system shall be able to support HTTP protocols
+    * 1.2.1.1. The system shall have a graphical diagram that contains topic names and their relations.
+    * 1.2.1.2. Each topic in the diagram shall be able to change size according to their popularity.
+    * 1.2.1.3. Diagram shall show relation by a link between connected topics.
+    * 1.2.1.4. Relation links shall change thickness basd on the power of relation between topics.   
+
   * 1.2.4. Search
     * 1.2.4.1. The system shall allow users and guests to search contributions.
     * 1.2.4.2. The system shall provide users advanced filtering. 
@@ -39,7 +37,6 @@
     * 1.2.5.1. Contents shall be able to be searched by tags
     * 1.2.5.2. Contents shall be able to be answered.
     * 1.2.5.3. Contents shall be able to be sharable by all users and guests.
-    * 1.2.5.4. Contents shall be able to be editable.
     * 1.2.5.5. Contents shall be able to votable.
     * 1.2.5.6. Contents shall be able to contain exterior links.
     * 1.2.5.7. Contents shall be uneditable after it is posted.
@@ -53,7 +50,6 @@
    * 1.3.1. The system shall be able to relate all contributions with respect to their tags
    * 1.3.2. The system shall be able to display populartiy of tags.
    * 1.3.3. The system shall be able to display relation between tags.
-   * 1.3.4. The system shall visualize the content by making prioritized ones are bigger than others.
  * **1.4. ADMINISTRATOR REQUIREMENTS**
    * 1.4.1. The system should allow administrators to delete contents.
    * 1.4.2. The system should allow administrators to ban user accounts.
@@ -61,8 +57,9 @@
 # 2. NONFUNCTIONAL REQUIREMENTS
 
  * 2.1. SECURITY
-   * 2.1. The system shall have a SSL secured connection.
-   * 2.1. The system shall encrypt passwords
+   * 2.1.1. The system shall have a SSL secured connection.
+   * 2.1.2. The system shall encrypt passwords.
+   * 2.1.3. The system shall be able to support HTTP protocols.
  * 2.2. PERFORMANCE
    * 2.2.1. The system shall respond to requests within 1 second.
    * 2.2.2. The system shall have a storage capacity up to 150 TB.
@@ -76,9 +73,12 @@
  * 2.5. MAINTAINABILITY
    * 2.5.1. The system shall have low complexity of base code (always less than N^3)
  * 2.6. DATABASE
-    * 2.6.1. The database system shall be able to use MySQL
-    * 2.6.2. The database system shall be able to store up to 150 TB data
-    * 2.6.3. The database system shall have administators
+    * 2.6.1. The database system shall be able to use MySQL.
+    * 2.6.2. The database system shall be able to store up to 150 TB data.
+    * 2.6.3. The database system shall have administators.
+    * 2.6.4. Relations in the database should be updated as soon as database tables changed.
+    * 2.6.5. Database tables should be consistent and simple.
+
 
 
 
