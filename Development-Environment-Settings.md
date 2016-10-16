@@ -21,3 +21,8 @@ Installation of Android Studio, Installation of Java Environment, Integrating Gi
     * Download and install Java SE Runtime Environment if missing [JRE 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) ![JRE 8u102](http://i.hizliresim.com/oE4l5X.png)
 
 For those who donot have an Intel processor, like me, you can use Geny Motion for emulating android studio projects. After signing up and in you can download Geny Motion emulator from [here](https://www.genymotion.com/)
+
+* Integrarting GitHub into Android Studio
+    * Before all you should have been installed Git on your machine
+    * Launch Android Studio
+    * 
