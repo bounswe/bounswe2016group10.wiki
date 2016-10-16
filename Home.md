@@ -5,6 +5,7 @@ This is a course project for CmpE 352 & CmpE 451 which are a course of Computer 
 ## Recently Modified
 * [[Mockups|Mockups]]
 * [[Requirement Analysis| Requirement Analysis]]
+* [[Development Environment Settings| Development Environment Settings]]
 
 ## Planning 
 
