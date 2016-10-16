@@ -25,4 +25,9 @@ For those who donot have an Intel processor, like me, you can use Geny Motion fo
 * Integrarting GitHub into Android Studio
     * Before all you should have been installed Git on your machine
     * Launch Android Studio
-    * 
+    * File/Settings/Version Control/GitHub 
+    * ![GitHub Integration](http://i.hizliresim.com/7A3pnY.png)
+    * Then click VCS/Eneable Version Control Integration in Android Studio main menu and select Git
+    * ![Enable VCS](http://i.hizliresim.com/rEzaG3.png)
+    * Then click OK, your Android Studio interface should be changed like following
+    * ![New Git Features on Interface](http://i.hizliresim.com/mEAaBZ.png)
