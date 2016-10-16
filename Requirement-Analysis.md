@@ -89,11 +89,16 @@
 * **User (Registered User)** : A user who uses the system by login to the system with a registered account
 * **Guest (Unregistered User)**: A user who uses the system without login in
 * **Admin**: The person who is able to administrate the system
-* **Content**: This is something  expressible that may include text, links, images, sounds and videos.
-* **Tags**:  Headers of topics which are mostly content categories
+* **Content**: This is something expressible that may include text, links, images, sounds and videos.
+* **Topic**: Any meaningfull subject gathering entries referring to this subject together i.e. fenerbahçe, sports.
+* **Entry**: A post object created by the user and added to the system under a certain topic which can be related with other topics by topic references. 
+* **Topic Reference**:  Headers of topics referring/linking to a topic.
 * **Profile**: An interface or storage part in which the users’ information are stored and represented
-* **Contribution**: Any content added to the system by the registered users
+* **Relation**: An instance of entries of two different topics in which entries refer the other topic using topic references. Relations include comments under entries because of that comments are sub items of an entry. i.e. entries hanving both fenerbahçe and beşiktaş topic references creates a relation.
+* **Relation Name**: Relation name, in other words predicate, is the name of any relation between two relations if any name is set for. i.e. fenerbahçe and beşiktaş topics can have a relation name sey "soccer team" or "super league".
+* **Contribution**: Any content provided by the user to the system: comment, entry, topic reference, web link, vote
 * **Vote**: Action of liking a content by a user
+* **Comment**: Any context written by a user below an entry which can include text and web links.
 * **Valid Username**: Unique username that has at least 8 characters .It must be consist of a-z, A-Z, 0-9 or symbols
 * **Advance Filtering**: Search options according to date,location,and occupation of the person who created the case.
 * **Website**: Web client part of the system
