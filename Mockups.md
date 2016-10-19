@@ -29,6 +29,7 @@ Topic-Topic Relation between two topics
 <img src="http://i.hizliresim.com/NkRarL.jpg">
 <img src="http://i.hizliresim.com/RQlmon.jpg">
 <img src="http://i.hizliresim.com/3AnrYp.jpg">
+<img src="http://hizliresimyukle.com/images/2016/10/19/2-search.png" alt="2-search.png" border="0" />
 
 ## **INITIAL DESIGN**
 It can be found in [here](https://drive.google.com/open?id=0B-diHqWcW_qiMmpENFd4cEo4Q0E)
