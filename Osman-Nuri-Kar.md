@@ -1,20 +1,5 @@
 My name is Osman Nuri Kar. I am a 3rd year undergrad student studying Computer Enginnering at Boğaziçi University. Interested in Search Engines, Database Management Systmes and Data itself. Currently I am in a software project in Computer Engineering department at Boğaziçi University.
 
-### Programming Skills
-
-* `C++`
-* `Java`
-* `Python`
-* `Perl`
-
-### Web Based Skills
-
-* `PHP`
-* `MySQL`
-* `HTML`
-* `CSS`
-* `JavaScript`
-
 ### Platform Based Skills
 
 * Android Developer
@@ -24,6 +9,8 @@ My name is Osman Nuri Kar. I am a 3rd year undergrad student studying Computer E
 
 * [CmpE 352 Software Project](https://github.com/bounswe/bounswe2016group10/wiki)
 * Android Application Project [Bilgi Havuzu](https://play.google.com/store/apps/details?id=onkar.datapool)
+* Android Application Project [Video Land - Youtube Video Downloader](https://play.google.com/store/apps/details?id=onkar.songlyrics)
+
 
 ### Hobbies
 * A *fisherman* on lakes and bosphorus
