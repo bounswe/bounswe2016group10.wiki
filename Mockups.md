@@ -24,11 +24,28 @@ Topic-Topic Relation between two topics
 
 ##**ANDROID MOCKUPS**
 
+Home/Topic View
+
 <img src="http://i.hizliresim.com/kEy4n9.jpg">
+
+View Topic Entries
+
 <img src="http://i.hizliresim.com/pEpyBn.jpg">
+
+View Comments of an Entry
+
 <img src="http://i.hizliresim.com/NkRarL.jpg">
+
+View Entries of a RelationShip Between Two Topics
+
 <img src="http://i.hizliresim.com/RQlmon.jpg">
+
+Add New Entry to a Topic
+
 <img src="http://i.hizliresim.com/3AnrYp.jpg">
+
+Search
+
 <img src="http://hizliresimyukle.com/images/2016/10/19/2-search.png" alt="2-search.png" border="0" />
 
 ## **INITIAL DESIGN**
