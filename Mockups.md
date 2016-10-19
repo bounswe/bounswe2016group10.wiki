@@ -10,7 +10,7 @@ Search "Madonna" topic
 
 <img src="http://i.hizliresim.com/kEy2am.png" width="700">
 
-Show comments/Add comments of/to the entry
+Show comments or add comments to/of the entry
 
 <img src="http://i.hizliresim.com/RQla4j.png" width="700">
 
