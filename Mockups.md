@@ -1,6 +1,6 @@
 # [Mockups](https://drive.google.com/open?id=0B-diHqWcW_qiMmpENFd4cEo4Q0E)
 
-<img src="https://s10.postimg.org/t7zjh6wy1/Taglife_Create.png" width="250">
+<img src="https://s10.postimg.org/t7zjh6wy1/Taglife_Create.png" width="600">
 
 [TOPIC] (https://s10.postimg.org/ar54qdgzt/Taglife_FB.png)
 [TOPIC alternative](https://s10.postimg.org/qybf6fo09/Taglife_FB_alternative.png)
