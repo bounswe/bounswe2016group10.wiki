@@ -1,2 +1,7 @@
 # [Mockups](https://drive.google.com/open?id=0B-diHqWcW_qiMmpENFd4cEo4Q0E)
 
+[CREATE] (https://s10.postimg.org/t7zjh6wy1/Taglife_Create.png)
+[TOPIC] (https://s10.postimg.org/ar54qdgzt/Taglife_FB.png)
+[TOPIC alternative](https://s10.postimg.org/qybf6fo09/Taglife_FB_alternative.png)
+[TOPIC & TOPIC] (https://s10.postimg.org/lpge8k5l5/Taglife_FB_TFF.png)
+[COMMENT] (https://s10.postimg.org/gpiy0lzyh/Taglife_Comment.png)
