@@ -1,4 +1,4 @@
-My name is Osman Nuri Kar. I am a 3rd year undergrad student studying Computer Enginnering at Boğaziçi University. Interested in Search Engines, Database Management Systmes and Data itself. Currently I am in a software project in Computer Engineering department at Boğaziçi University.
+My name is Osman Nuri Kar. I am a senior student studying Computer Enginnering at Boğaziçi University. Interested in Search Engines, Database Management Systmes and Data itself. Currently I am in a software project in Computer Engineering department at Boğaziçi University.
 
 ### Platform Based Skills
 
