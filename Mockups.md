@@ -1,4 +1,4 @@
-# [Mockups](https://drive.google.com/open?id=0B-diHqWcW_qiMmpENFd4cEo4Q0E)
+# MOCK-UP'S
 
 ##**WEB MOCKUPS**
 
@@ -16,3 +16,5 @@
 <img src="http://i.hizliresim.com/RQlmon.jpg">
 <img src="http://i.hizliresim.com/3AnrYp.jpg">
 
+## **INITIAL DESIGN**
+It can be found in [here](https://drive.google.com/open?id=0B-diHqWcW_qiMmpENFd4cEo4Q0E)
