@@ -6,6 +6,7 @@ This is a course project for CmpE 352 & CmpE 451 which are a course of Computer 
 * [[Mockups|Mockups]]
 * [[Requirement Analysis| Requirement Analysis]]
 * [[Development Environment Settings/Android Studio| Development Environment Settings]]
+* [[Android Demo Application(First Release) on GitHub | Android Demo Application on GitHub]]
 
 ## Planning 
 
