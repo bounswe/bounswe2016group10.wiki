@@ -2,11 +2,25 @@
 
 ##**WEB MOCKUPS**
 
-<img src="https://s10.postimg.org/t7zjh6wy1/Taglife_Create.png" width="700">
-<img src="https://s10.postimg.org/ar54qdgzt/Taglife_FB.png" width="700">
-<img src="https://s10.postimg.org/qybf6fo09/Taglife_FB_alternative.png" width="700">
-<img src="https://s10.postimg.org/lpge8k5l5/Taglife_FB_TFF.png" width="700">
-<img src="https://s10.postimg.org/gpiy0lzyh/Taglife_Comment.png" width="700">
+Show Topic of Fenerbahçe with entries
+
+<img src="http://i.hizliresim.com/qEZgn3.png" width="700">
+
+Search "Madonna" topic
+
+<img src="http://i.hizliresim.com/kEy2am.png" width="700">
+
+Show comments/Add comments of/to the entry
+
+<img src="http://i.hizliresim.com/RQla4j.png" width="700">
+
+Post new entry
+
+<img src="http://i.hizliresim.com/pEp7aL.png" width="700">
+
+Topic-Topic Relation between two topics
+
+<img src="http://i.hizliresim.com/NkRydP.png" width="700">
 
 ##**ANDROID MOCKUPS**
 
