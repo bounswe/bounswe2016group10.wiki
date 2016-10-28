@@ -24,14 +24,14 @@ Location: BM A2
 # Feed Back What Is Wrong ?
 
 * Change Homepage design
-* Descrie topic - topic reference relation better
-* Correct minor mistakes on mock ups
-* Be able to add more meaningful relations
+* Describe topic - topic reference relation better, add semantic tags
+* Correct minor mistakes on mock-ups
+* We should be able to add more meaningful relations
 
 # What Will We Do?
 
 * Database Design
 * Rest API
-* Fron end Development
+* Front end Development
 * Beta Testing
-* Delvery
+* Delivery
