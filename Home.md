@@ -36,7 +36,9 @@ This is a course project for CmpE 352 & CmpE 451 which are a course of Computer 
 * [[Mustafa Feyzioğlu|Mustafa Feyzioğlu]]
 * [[Ozan Kepenek|Ozan Kepenek]]
 
+## Milestone Reports
 
+* [[Milestone Report 1|Milestone Report 1]]
 
 ## Meetings
 
