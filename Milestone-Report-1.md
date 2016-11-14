@@ -33,7 +33,8 @@ Development Environment
 
 * We created mockups of only the main important pages. The tool we used is a simple mockup preparing tool, it prevented us to add all features at first point. Our mockups will be updated according to the project development. Mockups of detail pages will be created as the project evaluates.
 
-* We have decided to the languages, frameworks, and development environments for the implementation phase. Responsibilities are redistributed among the members with newly joined one. Still, the plans need to be updated again with added details.
+* We have decided to the languages, frameworks, and development environments for the implementation phase. Our technical properties are; Python Backend Using Django Framework, Javascript Frontend using AngularJS, Android Application, MySQL Database
+
 
 * We are on the track according to our plans. This week the implementation phase will be started completely. We already have main structures for android and backend parts on our Github repository.
 
@@ -51,6 +52,5 @@ Development Environment
 
 Milestone 2 - 17.11.2016
 
-* A working version with the core functionalities for web and mobile
-* More refined and precise requirements without ambiguity
-* Team communication and workflow integration regarding issue management
+-Implement database design
+-Implement rest API
