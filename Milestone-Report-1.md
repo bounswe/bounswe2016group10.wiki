@@ -52,5 +52,5 @@ Development Environment
 
 Milestone 2 - 17.11.2016
 
--Implement database design
--Implement rest API
+* -Implement database design
+* -Implement rest API
