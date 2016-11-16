@@ -4,6 +4,7 @@ This is a course project for CmpE 352 & CmpE 451 which are a course of Computer 
 
 ## Recently Modified
 * [[Milestone Report 1|Milestone Report 1]]
+* [[Initial Plan | Initial Plan]]
 * [[Customer Meeting 3| Customer Meeting 3]]
 * [[Customer Meeting 2| Customer Meeting 2]]
 * [[Mockups|Mockups]]
