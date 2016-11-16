@@ -61,6 +61,7 @@ This is a course project for CmpE 352 & CmpE 451 which are a course of Computer 
 
 ## References
 
+* [[REST resources|REST resources]]
 * [[Git| Git Basics]]
 * [[Issue System| Issue System]]
 * [Scrum](https://github.com/bounswe/bounswe2016group10/wiki/Scrum:-SWE-creates-products-planning--and-using-advanced-timing-methodologies)
