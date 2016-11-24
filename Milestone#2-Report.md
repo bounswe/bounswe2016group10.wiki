@@ -43,11 +43,15 @@ The inconsistency between our design and customer wants was solved. We added thi
 ## Actions
 
 * We have to spend more time than any groups in order to fill gap between them and us. 
-* Front-end team should more 
+* Front-end team should more focus on visualisation of web pages
+* Android team and Front-end team should spend more time for details for design issues. 
+* We should finish the database API as soon as possible. 
 
 ## Next Milestone
 
 Milestone 3 - 5.12.2016
 
-* -Implement database design
-* -Implement rest API
+* Implement database design
+* Implement rest API
+* Android Front End Development 
+* Web Front End Development
