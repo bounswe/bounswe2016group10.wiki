@@ -3,7 +3,8 @@
 This is a course project for CmpE 352 & CmpE 451 which are a course of Computer Engineering department at Boğaziçi University. 
 
 ## Recently Modified
-* [[Milestone Report 1|Milestone Report 1]]
+* [[Milestone#2 Report|Milestone#2 Report]]
+* [[Milestone#1 Report |Milestone Report 1]]
 * [[Initial Plan | Initial Plan]]
 * [[Customer Meeting 3| Customer Meeting 3]]
 * [[Customer Meeting 2| Customer Meeting 2]]
