@@ -32,22 +32,18 @@ The inconsistency between our design and customer wants was solved. We added thi
 
 * The process of the updating our works was not so easy because we had to deal with some new issues. Solving this cost a great amount of time to us. This time we spent for reducing our project design inconsistency should be used for focusing on designing database models and implementing those.  Although the requirements we had from the previous milestone, we needed to change some of features in order to be able to implement it within the required way. 
 
-* We had some issues for working on project together because we had a little knowledge how to use git. We learned a lot working on it. Actually, We learned from our mistakes and understood how to avoid them. The main solution for keeping away from them was using SourceTree. 
+* We had some issues for working on project together because we had a little knowledge how to use git. We learned a lot while working on it. Actually, We learned from our mistakes and understood how to avoid them. The main solution for keeping away from them was using SourceTree. Now, our team members know how to add what they change in the project.
 
-* We have decided to the languages, frameworks, and development environments for the implementation phase. Our technical properties are; Python Backend Using Django Framework, Javascript Frontend using AngularJS, Android Application, MySQL Database
+*Although, the server for this project is ready to use, our web system is still operating on local machines and android system is working on different server than the our main server. We need to fix it because they should work simultaneously on main server. It should be considered as a problem because we have to show same information to users working on different environment. 
 
+* Database design could not be finished because we had limited time because of time loss for changes in project. Our database team worked for not only producing database that can just operate basic jobs; login, logout, add topic, add entry but also working on building API for database. Finished parts can be used in our system but they are not enough to build a MVP. That's why, we need to implement database as soon as possible in order to save enough time to build a good front-end for our project. Also, our API should be ready in any time soon because of the same reason. 
 
-* We are on the track according to our plans. This week the implementation phase will be started completely. We already have main structures for android and backend parts on our Github repository.
+* In the plan, we do not expect finishing the front-end work but also, we do not except this much unfinished jobs. We have a basic page visualisation for base and we have built some basic pages onto it. Login and Register pages are fully finished and main page and commendable page are now nearly same with our mock-ups. 
 
 ## Actions
 
-* Go through requirements again. Make sure to resolve inconsistent parts and remove unnecessary features.
-
-* Communicate with the customers to make sure that the requirements does not miss any features the customers wanted.
-
-* Update development plan with android and design tasks
-
-* Complete initial project setup and base structure of Android project
+* We have to spend more time than any groups in order to fill gap between them and us. 
+* Front-end team should more 
 
 ## Next Milestone
 
