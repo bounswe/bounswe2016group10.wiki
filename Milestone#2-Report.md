@@ -13,6 +13,7 @@
 * [[Batuhan Demir|Batuhan Demir]]
 * [[Mustafa Feyzioğlu|Mustafa Feyzioğlu]]
 * [[Ozan Kepenek|Ozan Kepenek]]
+
 ## Objectives
 
 The main objective of this milestone was preparing database design according to our requirements and implementing design that we planed into the system and turning this implementation as database API.Moreover, Building fully connected git environment was significant to be able to work together and finishing some basic front-end visions were our aims for this milestone.
@@ -29,9 +30,9 @@ The inconsistency between our design and customer wants was solved. We added thi
 
 ## Assesment
 
-* The process of the updating our works was not so easy because we had to deal with some new issues. Solving this cost a great amount of time to us. This time we spent for reducing our project design inconsistency should be used for focusing on designing database models and implementing those.  Although the requirements we had from the previous semester were consistent in theory, we needed to reduce the number of features in order to be able to implement it within the required period. 
+* The process of the updating our works was not so easy because we had to deal with some new issues. Solving this cost a great amount of time to us. This time we spent for reducing our project design inconsistency should be used for focusing on designing database models and implementing those.  Although the requirements we had from the previous milestone, we needed to change some of features in order to be able to implement it within the required way. 
 
-* We created mockups of only the main important pages. The tool we used is a simple mockup preparing tool, it prevented us to add all features at first point. Our mockups will be updated according to the project development. Mockups of detail pages will be created as the project evaluates.
+* We had some issues for working on project together because we had a little knowledge how to use git. We learned a lot working on it. Actually, We learned from our mistakes and understood how to avoid them. The main solution for keeping away from them was using SourceTree. 
 
 * We have decided to the languages, frameworks, and development environments for the implementation phase. Our technical properties are; Python Backend Using Django Framework, Javascript Frontend using AngularJS, Android Application, MySQL Database
 
