@@ -1,0 +1,1 @@
+You can find Browsable API Documentation here: [TagLife Rest API Docs](http://custom-env.dpwai7zqmg.us-west-2.elasticbeanstalk.com/docs/)
