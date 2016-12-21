@@ -1,4 +1,4 @@
-![](http://i.hizliresim.com/8DV3p1.jpg)
+![](https://pbs.twimg.com/profile_images/796477825800925184/OcH9cdw7.jpg)
 
 ----
 
