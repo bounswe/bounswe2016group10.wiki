@@ -2,7 +2,7 @@
 
 This is a course project for CmpE 352 & CmpE 451 which are a course of Computer Engineering department at Boğaziçi University. 
 
-HomePage: [TagLife](custom-env.dpwai7zqmg.us-west-2.elasticbeanstalk.com/)
+HomePage: [Project HomePage](http://custom-env.dpwai7zqmg.us-west-2.elasticbeanstalk.com)
 
 Rest API: [[REST Api|TagLife REST API]]
 
