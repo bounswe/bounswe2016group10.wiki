@@ -36,23 +36,47 @@ Our web development part is now fully functional and it includes nearly every fe
 * Git connections with sourcetree
 * Front-end htmls and their js and ccs work
 * Android app without showing map
+* All other non-coded works except test case results
 
 ## Assessment
 
-* The process of catching up our project plan was not so easy because we had to deal with some much different works that we aimed finished before that this time interval. we spent great amount of time to us. This time we spent for reducing our time difference between real time and planned time be used for focusing on implementing the pages we could not finish or android works and more detailed maps and more efficient semantic search.
+* The process of catching up our project plan was not so easy because we had to deal with some much different works that we aimed finished before that this time interval. we spent great amount of time to us. This time we spent for reducing our time difference between real time and planned time can be used for focusing on implementing the pages we could not finish or android works and more detailed maps and more efficient semantic search or implementing voting system.
 
-* We had some issues for working on project together because we had a little knowledge how to use git. We started to use Sourcetree, application of Atlassian, in last milestone. Now, our developers are really capable to work with it. 
 
-*Although, the server for this project is working with very early stage of our database that we deployed awhile ago, our web system is operating on local machines with finished database system and android system is working on the our main server. We need to fix it because they should work simultaneously on main server. It should be considered as a problem because we have to show same information to users working on different environment. 
+*Although, the server for this project is working with very early stage of our database that we deployed awhile ago, our web system is operating on local machines with finished database system and android system is working on the our main server. We could not fix it because of time shortage. It should be considered as a problem because we have to show same information to users working on different environment. Therefore, we had to show our presentation in local machine. 
 
-* Database implementation was nearly finished but we had some difficulties in signed in user. Our database team worked on it and are looking for problem in the system. Finished parts can be used in our system but they are enough to build a MVP. That's why, we need to focus on frontend side more carefully as soon as possible in order to build a good MVP for our project.  
+* Database implementation was nearly finished but we have not worked on voting system sufficiently. Finished parts can be used in our system but they are enough to build a MVP. That's why, they need to focus on frontend and android feedback to fill the gap in system.  
 
-* In the plan, we do expect finishing the front-end work but we do not expect facing with difficulties in signed user tracking. We have a basic page visualisation for base pages. those pages are fully finished and are now nearly same with our mock-ups. However we need to build a solid map view.
+* In the plan, we do expect finishing the front-end work but we do not expect facing with difficulties in
+deployment problems with amazon. We needed to solved it given time interval. 
+
+* We can show tags entries, profiles, tags, relations as predicates, topics and add them to the system.We can also create a maps showing predicates as lines and topics as circles and map circles can be a clickable inorder to show  topic page. Although, we need to work on a better map view, the map we implemented might be beyond our expectations after second milestone. 
+
+* The changes in our project after first milestone is limited us to build a better project because of the time lag. It cost a real great time to go back what we achieved in first milestone. But of course, there was customer expectations we needed to fit in. That's why, it should not be excuses but it should be a lesson. 
+
+
+Lesson Learned
+
+* The software development cannot be underestimated. We always work along or a couple in other classes projects. However, in real life, that does not work like that. That's why, showing the hardness of the software development in this class makes us ready for real life. 
+
+* Usage of tools are critical. In design face, we used a lot helper tools that 
+
+Tools and technologies
+
+* Google Documents
+* SourceTree
+* PyCharm
+* PostMan
+* Cors 
+* Project Libre
+* GitHub
+* Django
+* Lucidchart
+* NinjaMock-ups
+
+The tools we are using help us a lot and ease the implementation phase greatly.
 
 ## Actions
 
-* We have to spend more time than any groups in order to fill gap between them and us. 
-* Front-end team should more focus on visualisation of map
-* Android team and Front-end team should spend more time for details for design issues. 
-* Database team should focus on tracking signing issue.
-
+* Deploy the project
+* Prepare Test case results
