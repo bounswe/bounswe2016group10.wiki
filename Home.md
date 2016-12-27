@@ -9,6 +9,7 @@ Rest API: [[REST Api|TagLife REST API]]
 
 ## Recently Modified
 * [[User Manual|User Manual]]
+* [[Final Project Assessment|Final Project Assessment]]
 * [[Project Video|Project Video]]
 * [[Milestone#3 Report|Milestone#3 Report]]
 * [[Milestone#2 Report|Milestone#2 Report]]
